@@ -10,14 +10,8 @@
 <meta name="theme-color" content="#006070">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23f7cb5f'/%3E%3Crect x='19' y='4' width='12' height='32' rx='6' transform='rotate(18 25 20)' fill='%23f7cb5f'/%3E%3C/svg%3E">
 
-<script>
-  /* =====================================================
-   * KONFIGURASI UNTUK GITHUB PAGES
-   * Isi dengan URL Web App Apps Script (yang berakhiran /exec).
-   * Saat dibuka langsung dari Apps Script, nilai ini diabaikan.
-   * ===================================================== */
-  window.HRLAB_API_URL = 'https://script.google.com/macros/s/AKfycbyQZzL8mDlp9mbMMPMn1qjIvYeCO_Ne6QytjxPY0GyinriT5ZlM8QQ6grMiRh9QNhb4Iw/exec';
-</script>
+<!-- URL Web App Apps Script dibaca dari config.js (isi sekali saja). Dibuka dari Apps Script: file ini tidak dipakai. -->
+<script src="config.js"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -320,6 +314,11 @@
               <svg x-show="isFree(item)" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
               <span x-text="isFree(item) ? labelGratis : labelBerbayar"></span>
             </a>
+            <a x-show="item['Link Detail']" :href="item['Link Detail']"
+               class="mt-1 flex min-h-[44px] items-center justify-center gap-1 rounded-full text-sm font-semibold text-teal hover:underline focus-ring">
+              Lihat detail produk
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
           </div>
         </article>
       </template>
@@ -416,7 +415,7 @@
   <div class="max-w-6xl mx-auto px-5 py-10">
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
       <div class="flex items-center gap-2.5">
-        <svg width="26" height="26" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 40 40" fill="none" aria-hidden="true" class="shrink-0">
           <circle cx="10.5" cy="10.5" r="6.5" fill="#f7cb5f"/>
           <rect x="19" y="4" width="12" height="32" rx="6" transform="rotate(18 25 20)" fill="#f7cb5f"/>
         </svg>
@@ -480,7 +479,7 @@
 
         // Mode 2: dibuka dari GitHub Pages / hosting lain → ambil JSON dari Web App
         const api = window.HRLAB_API_URL;
-        if (!api || api.indexOf('script.google.com') === -1) { onFail('HRLAB_API_URL belum diisi'); return; }
+        if (!api || api.indexOf('script.google.com') === -1) { onFail('config.js belum diisi: ganti PASTE_URL_WEB_APP_DI_SINI dengan URL /exec'); return; }
         fetch(api + (api.includes('?') ? '&' : '?') + 'api=1')
           .then(r => r.json())
           .then(onData)
