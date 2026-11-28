@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23f7cb5f'/%3E%3Crect x='19' y='4' width='12' height='32' rx='6' transform='rotate(18 25 20)' fill='%23f7cb5f'/%3E%3C/svg%3E">
+<title>PKWT/PKWTT Generator | HR Lab Hub</title>
+<meta content="Kontrak kerja PKWT/PKWTT jadi tanpa copy-paste. Data karyawan dari Google Sheets langsung jadi Google Doc + PDF, tersimpan rapi per karyawan." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,.font-head{font-family:'Sora',system-ui,sans-serif;letter-spacing:-0.02em}
+  .hero-bg{
+    background-color:#071B1A;
+    background-image:
+      radial-gradient(880px 520px at 10% -12%, rgba(15,118,110,.90), transparent 62%),
+      radial-gradient(680px 420px at 92% -4%, rgba(245,158,11,.20), transparent 66%),
+      radial-gradient(620px 520px at 72% 112%, rgba(15,118,110,.40), transparent 70%),
+      linear-gradient(180deg,#051312 0%, #07201D 55%, #0A2A27 100%);
+  }
+  .hero-grid{
+    background-image:linear-gradient(to right, rgba(255,255,255,.055) 1px, transparent 1px),
+                     linear-gradient(to bottom, rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+    -webkit-mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+  }
+  .btn-accent{
+    background-image:linear-gradient(135deg,#FCD34D 0%,#F59E0B 52%,#D97706 100%);
+    box-shadow:0 14px 34px -14px rgba(245,158,11,.75);
+    transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+  }
+  .btn-accent:hover{transform:translateY(-1px);filter:brightness(1.04);box-shadow:0 18px 40px -14px rgba(245,158,11,.85)}
+  .btn-accent:active{transform:translateY(0)}
+  .card-hover{transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
+  .card-hover:hover{transform:translateY(-3px);box-shadow:0 22px 45px -28px rgba(15,23,42,.35);border-color:rgba(15,118,110,.35)}
+  .grad-text{background-image:linear-gradient(100deg,#5EEAD4 0%,#FCD34D 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:#0F766E}
+  .ico{display:flex;height:44px;width:44px;align-items:center;justify-content:center;border-radius:.5rem;background:rgba(15,118,110,.1);color:#0F766E}
+  details summary::-webkit-details-marker{display:none}
+  details summary{list-style:none}
+  details summary .chev{transition:transform .2s ease}
+  details[open] summary .chev{transform:rotate(180deg)}
+  details[open] summary{color:#0F766E}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- HERO: PAIN HOOK -->
+<section class="hero-bg relative overflow-hidden" data-section-id="sec_1_efefe165" id="top">
+<div class="hero-grid pointer-events-none absolute inset-0"></div>
+<div class="relative mx-auto max-w-6xl px-5 pt-5 sm:pt-6">
+<nav aria-label="Navigasi" class="flex items-center justify-between gap-4">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../">
+<svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg>
+<span class="font-head text-[14px] font-bold text-white">HR Lab Hub</span>
+</a>
+<a class="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-4 text-[13px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10" href="../#produk">
+<svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24" width="14"><path d="m15 18-6-6 6-6"></path></svg>
+Semua produk
+</a>
+</nav>
+</div>
+<div class="relative mx-auto max-w-6xl px-5 pb-16 pt-10 sm:pb-20 sm:pt-12 md:pb-24 md:pt-14">
+<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+<div class="lg:col-span-7">
+<div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-teal-100 sm:text-[12px]" data-editable="badge_hero" data-editable-type="text">
+<span class="h-1.5 w-1.5 rounded-full bg-[#F59E0B]"></span>
+        PKWT/PKWTT Generator
+      </div>
+<h1 class="font-head text-[2.05rem] font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-[3.4rem]" data-editable="judul_hero" data-editable-type="text">
+        Sudah tahun 2026, kenapa kontrak kerja masih dibuat dengan <span class="grad-text" data-editable="judul_hero_hl" data-editable-type="text">copy-paste?</span>
+</h1>
+<p class="mt-6 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[17px]" data-editable="sub_hero" data-editable-type="text">
+        Buka template lama, ganti nama, salin NIK, cek tanggal, simpan PDF, rapikan folder. Lalu ulangi untuk karyawan berikutnya. Pekerjaannya kecil, tapi diam-diam memakan waktu, tenaga, dan biaya tim HR setiap bulan.
+      </p>
+</div>
+<div class="lg:col-span-5">
+<p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-400" data-editable="label_kalimat" data-editable-type="text">Kalimat yang sering terdengar di ruang HR</p>
+<div class="space-y-3 text-[14.5px] text-slate-100">
+<div class="rounded-lg rounded-bl-sm border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur" data-editable="kalimat_1" data-editable-type="text">“Mbak, nama saya di kontrak salah huruf.”</div>
+<div class="ml-6 rounded-lg rounded-br-sm border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur" data-editable="kalimat_2" data-editable-type="text">“Kontrak si A yang terakhir yang mana ya?”</div>
+<div class="rounded-lg rounded-bl-sm border border-[#F59E0B]/40 bg-[#F59E0B]/10 px-5 py-4 backdrop-blur" data-editable="kalimat_3" data-editable-type="text">“Perpanjangan bulan ini ada 20 orang, belum ada yang jadi.”</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MASALAH: 6 ASPEK -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_2_3afa32e0" id="masalah">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Masalahnya</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_masalah" data-editable-type="text">Biaya kontrak manual jauh lebih besar dari yang terlihat.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]" data-editable="isi_masalah" data-editable-type="text">Satu kontrak memang hanya 15 menit. Tapi kalau dihitung dari semua sisi, cara kerja ini merugikan lebih dari sekadar waktu.</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Waktu</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_1" data-editable-type="text">Jam kerja habis untuk mengetik ulang</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_1_isi" data-editable-type="text">Satu kontrak bisa 15 menit. Saat rekrutmen ramai atau musim perpanjangan, kontrak menumpuk di akhir bulan bersamaan dengan payroll.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Tenaga &amp; fokus</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_2" data-editable-type="text">HR jadi tukang ketik, bukan partner bisnis</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_2_isi" data-editable-type="text">Pekerjaan berulang menguras energi. Waktu untuk onboarding, engagement, atau analisis karyawan selalu kalah oleh dokumen yang harus segera jadi.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="14" rx="2" width="20" x="2" y="5"></rect><path d="M2 10h20"></path><path d="M6 15h4"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Biaya</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_3" data-editable-type="text">Biaya tersembunyi yang terus berjalan</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_3_isi" data-editable-type="text">Lembur, cetak ulang, dan jam kerja HR yang dibayar untuk copy-paste. Sementara software HRIS umumnya ditagih per karyawan setiap bulan.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Risiko kesalahan</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_4" data-editable-type="text">Satu salah ketik, urusannya panjang</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_4_isi" data-editable-type="text">Salah nama, NIK, atau tanggal berlaku berarti revisi, tanda tangan ulang, dan kredibilitas HR dipertanyakan. Di dokumen hukum, detail kecil itu penting.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Arsip</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_5" data-editable-type="text">File tercecer, status tidak jelas</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_5_isi" data-editable-type="text">Kontrak tersebar di laptop, email, dan folder berbeda. Sudah ditandatangani atau belum? Versi mana yang final? Saat audit, semua dicari ulang.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Tertinggal teknologi</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_6" data-editable-type="text">Cara kerja sama seperti 10 tahun lalu</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="masalah_6_isi" data-editable-type="text">Google Sheets, Docs, dan Drive sudah dipakai setiap hari, tapi masih sebatas tempat mengetik. Padahal alat yang sama bisa bekerja otomatis.</p>
+</div>
+</div>
+<div class="mt-10 rounded-lg bg-[#0F172A] px-6 py-6 md:px-8">
+<p class="text-[15px] leading-relaxed text-slate-200 sm:text-[17px]" data-editable="hitungan_masalah" data-editable-type="text">Coba hitung: 20 kontrak baru dan perpanjangan per bulan × 15 menit = <span class="font-bold text-[#FCD34D]">5 jam</span> setiap bulan, atau <span class="font-bold text-[#FCD34D]">60 jam</span> setahun, hanya untuk copy-paste dan merapikan file. Belum termasuk waktu memperbaiki yang salah ketik.</p>
+</div>
+</div>
+</section>
+
+<!-- SOLUSI -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_2b_solusi" id="solusi">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Solusinya</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_solusi" data-editable-type="text">Kontrak kerja jadi tanpa copy-paste.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]" data-editable="isi_solusi" data-editable-type="text"><span class="font-head font-bold text-[#0F172A]">PKWT/PKWTT Generator</span> adalah aplikasi Google Apps Script untuk tim HR yang ingin dikenal rapi, cepat, dan bebas salah ketik. Pilih karyawan, pilih template, klik Buat. Kontrak langsung jadi Google Doc + PDF.</p>
+</div>
+<div class="mt-10 overflow-hidden rounded-lg border border-slate-200">
+<div class="grid grid-cols-2 bg-[#0F172A] px-5 py-3 text-[12px] font-bold uppercase tracking-[0.12em] sm:px-6">
+<span class="text-slate-400">Sebelumnya</span><span class="text-[#FCD34D]">Dengan Generator</span>
+</div>
+<div class="divide-y divide-slate-200 text-[14px] leading-relaxed sm:text-[14.5px]">
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500" data-editable="sblm_1" data-editable-type="text">± 15 menit per kontrak</span><span class="font-semibold text-[#0F172A]" data-editable="ssdh_1" data-editable-type="text">Tiga klik: pilih karyawan, pilih template, Buat</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500" data-editable="sblm_2" data-editable-type="text">Salin data satu per satu dari spreadsheet</span><span class="font-semibold text-[#0F172A]" data-editable="ssdh_2" data-editable-type="text">Data terisi otomatis dari data karyawan</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500" data-editable="sblm_3" data-editable-type="text">Rawan salah nama, NIK, dan tanggal</span><span class="font-semibold text-[#0F172A]" data-editable="ssdh_3" data-editable-type="text">Diambil dari sumber yang sama, tanggal ditulis otomatis</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500" data-editable="sblm_4" data-editable-type="text">File tercecer, status ditanya ulang</span><span class="font-semibold text-[#0F172A]" data-editable="ssdh_4" data-editable-type="text">Tersimpan per karyawan + riwayat dan status kontrak</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500" data-editable="sblm_5" data-editable-type="text">Software HR berlangganan bulanan</span><span class="font-semibold text-[#0F172A]" data-editable="ssdh_5" data-editable-type="text">Sekali bayar, jalan di akun Google sendiri</span></div>
+</div>
+</div>
+<div class="mt-8">
+<a class="inline-flex items-center gap-2 text-[15px] font-semibold text-[#0F766E] hover:underline" data-editable="link_cara" data-editable-type="text" href="#cara-kerja" data-scroll="sec_3_b70a484c">Lihat cara kerjanya ↓</a>
+</div>
+</div>
+</section>
+
+<!-- CARA KERJA -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_3_b70a484c" id="cara-kerja">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Cara kerja</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_cara" data-editable-type="text">Tiga langkah. Selesai.</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">1</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_1" data-editable-type="text">Pilih karyawan</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="langkah_1_isi" data-editable-type="text">Daftar diambil langsung dari spreadsheet data karyawan Anda. Tidak perlu input ulang.</p>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">2</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_2" data-editable-type="text">Pilih template</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="langkah_2_isi" data-editable-type="text">PKWT, PKWTT, perpanjangan, atau amandemen. Semua memakai format Google Docs perusahaan Anda.</p>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">3</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]" data-editable="heading_3" data-editable-type="text">Klik Buat</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="langkah_3_isi" data-editable-type="text">Google Doc + PDF jadi, tersimpan di folder karyawan di Google Drive, dan tercatat di riwayat.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" data-section-id="sec_5_1e467509" id="video">
+<div class="mx-auto max-w-4xl px-5">
+<div class="text-center">
+<p class="eyebrow">Video preview</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_video" data-editable-type="text">Lihat sendiri, dari klik sampai PDF.</h2>
+<p class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600 sm:text-[16px]" data-editable="isi_video" data-editable-type="text">Tonton cara kerja aplikasinya langsung di sini sebelum membeli.</p>
+</div>
+<div class="mt-9 overflow-hidden rounded-lg border border-slate-200 shadow-[0_30px_60px_-40px_rgba(15,23,42,.55)]">
+<div class="relative aspect-video w-full bg-[#0F172A]">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute inset-0 h-full w-full" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/QIxpD0zokKc?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Preview PKWT/PKWTT Generator"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FITUR -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_4_2cfc19b8" id="fitur">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Fitur utama</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_fitur" data-editable-type="text">Yang biasanya dikerjakan manual, sekarang otomatis.</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 3h18v18H3z"></path><path d="M3 9h18M3 15h18M9 3v18"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_1_judul" data-editable-type="text">Data terisi otomatis</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_1_isi" data-editable-type="text">Nama, jenis kelamin, tempat &amp; tanggal lahir, KTP, NPWP, alamat, posisi, level, divisi, dan lokasi diambil dari spreadsheet data karyawan.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_2_judul" data-editable-type="text">Tanggal dalam Bahasa Indonesia</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_2_isi" data-editable-type="text">Hari, tanggal, bulan, dan tahun ditulis otomatis. Contoh: Senin, 2 Februari 2026.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_3_judul" data-editable-type="text">Template perusahaan Anda sendiri</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_3_isi" data-editable-type="text">Bebas pakai banyak template di Google Docs: PKWT, PKWTT, perpanjangan, amandemen.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_4_judul" data-editable-type="text">Google Doc + PDF, rapi per karyawan</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_4_isi" data-editable-type="text">Hasil langsung tersimpan di folder masing-masing karyawan di Google Drive. Tidak ada lagi file tercecer.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_5_judul" data-editable-type="text">Riwayat &amp; status kontrak</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_5_isi" data-editable-type="text">Semua kontrak tercatat dengan status Draft, Final, Ditandatangani, atau Dibatalkan. Bisa dicari kapan saja.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M12 5v14M5 12h14"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_6_judul" data-editable-type="text">Field tambahan sesuka Anda</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_6_isi" data-editable-type="text">Butuh data lain? Tambahkan sendiri, misalnya {{GAJI POKOK}} dari kolom gaji.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_7_judul" data-editable-type="text">Panduan placeholder di aplikasi</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_7_isi" data-editable-type="text">Daftar placeholder tersedia di dalam aplikasi, plus template contoh yang bisa dibuat sekali klik.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_8_judul" data-editable-type="text">Hak akses per email</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_8_isi" data-editable-type="text">Atur siapa saja di tim HR yang boleh membuka dan membuat kontrak.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M12 18h.01"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]" data-editable="fitur_9_judul" data-editable-type="text">Nyaman di mana saja</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600" data-editable="fitur_9_isi" data-editable-type="text">Tampilan HP &amp; desktop, mode gelap, dan pilihan bahasa EN/ID.</p></div>
+</div>
+</div>
+</section>
+
+<!-- CONTOH TEMPLATE -->
+<section class="bg-white py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_5a_contoh">
+<div class="mx-auto max-w-6xl px-5">
+<div class="mx-auto max-w-2xl text-center">
+<p class="eyebrow">Cara template bekerja</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_contoh" data-editable-type="text">Tulis placeholder sekali, terisi selamanya.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600" data-editable="isi_contoh" data-editable-type="text">Di template Google Docs, bagian yang berubah cukup ditandai. Aplikasi mengisinya dengan data karyawan yang dipilih.</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+<div class="rounded-lg border border-dashed border-slate-400 bg-[#F8FAFC] p-6">
+<p class="mb-4 text-xs font-semibold uppercase tracking-wide text-slate-500">Template Anda</p>
+<p class="text-sm leading-loose" style="font-family:ui-monospace,Menlo,monospace">Yang bertanda tangan di bawah ini, <span class="rounded bg-[#0F766E]/10 px-1 text-[#0F766E]">{{NAMA}}</span>, lahir di <span class="rounded bg-[#0F766E]/10 px-1 text-[#0F766E]">{{TEMPAT LAHIR}}</span>, menjabat sebagai <span class="rounded bg-[#0F766E]/10 px-1 text-[#0F766E]">{{POSISI}}</span>, berlaku mulai <span class="rounded bg-[#0F766E]/10 px-1 text-[#0F766E]">{{TANGGAL MULAI}}</span> dengan gaji <span class="rounded bg-[#0F766E]/10 px-1 text-[#0F766E]">{{GAJI POKOK}}</span>.</p>
+</div>
+<div class="rounded-lg border-2 border-[#0F766E] bg-white p-6">
+<p class="mb-4 text-xs font-semibold uppercase tracking-wide text-[#0F766E]">Hasil otomatis</p>
+<p class="text-sm leading-loose">Yang bertanda tangan di bawah ini, <b>Rina Anggraini</b>, lahir di <b>Bandung</b>, menjabat sebagai <b>Staff Finance</b>, berlaku mulai <b>Senin, 2 Februari 2026</b> dengan gaji <b>Rp6.500.000</b>.</p>
+</div>
+</div>
+<p class="mt-4 text-center text-xs text-slate-500">Ilustrasi. Nama placeholder lengkap ada di panduan dalam aplikasi.</p>
+</div>
+</section>
+
+<!-- COCOK UNTUK -->
+<section class="bg-[#0F766E]/[0.05] py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_6_8c211086">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Sebelum membeli</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_cocok" data-editable-type="text">Cocok untuk Anda?</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<h3 class="font-head mb-4 font-bold text-[#0F172A]" data-editable="cocok_judul" data-editable-type="text">Cocok jika Anda…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span data-editable="cocok_1" data-editable-type="text">Membuat kontrak PKWT/PKWTT rutin setiap bulan</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span data-editable="cocok_2" data-editable-type="text">Sudah punya data karyawan di Google Sheets (atau siap memindahkannya)</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span data-editable="cocok_3" data-editable-type="text">Tim HR kecil yang ingin kerja cepat tanpa beli software mahal</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span data-editable="cocok_4" data-editable-type="text">Ingin data tetap di akun Google perusahaan sendiri</span></li>
+</ul>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<h3 class="font-head mb-4 font-bold text-[#0F172A]" data-editable="tidak_cocok_judul" data-editable-type="text">Kurang cocok jika Anda…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-600">
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span data-editable="tidak_cocok_1" data-editable-type="text">Mencari aplikasi online siap login tanpa instalasi sama sekali</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span data-editable="tidak_cocok_2" data-editable-type="text">Hanya bekerja dengan Excel dan Word offline, tanpa akun Google</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span data-editable="tidak_cocok_3" data-editable-type="text">Membutuhkan naskah kontrak yang sudah ditinjau ahli hukum</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PENAWARAN -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" data-section-id="sec_7_802f07e9" id="penawaran">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow">Penawaran</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_penawaran" data-editable-type="text">Sekali bayar, dipakai untuk semua kontrak berikutnya.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]" data-editable="isi_penawaran" data-editable-type="text">Bandingkan dengan 60 jam setahun yang habis untuk copy-paste kontrak.</p>
+</div>
+<div class="mt-10 rounded-lg border border-[#0F766E]/20 bg-white p-6 shadow-[0_25px_60px_-40px_rgba(15,118,110,.55)] sm:p-10">
+<div class="inline-flex items-center gap-2 rounded-full bg-[#F59E0B]/15 px-3 py-1.5 text-[11.5px] font-bold uppercase tracking-[0.1em] text-[#92400E]" data-editable="label_harga" data-editable-type="text">
+<span class="h-1.5 w-1.5 rounded-full bg-[#F59E0B]"></span>
+          Yang Anda dapatkan
+        </div>
+<h3 class="font-head mt-5 text-[19px] font-bold text-[#0F172A] sm:text-[21px]" data-editable="heading_1" data-editable-type="text">PKWT/PKWTT Generator</h3>
+<ul class="mt-5 space-y-4 text-[14.5px] leading-relaxed text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]" data-editable="dapat_1_judul" data-editable-type="text">File aplikasi (Code.gs &amp; Index.html)</p><p class="text-[13.5px] text-slate-500" data-editable="dapat_1_isi" data-editable-type="text">Dipasang di Google Sheets + Apps Script milik Anda.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]" data-editable="dapat_2_judul" data-editable-type="text">Panduan instalasi (PDF)</p><p class="text-[13.5px] text-slate-500" data-editable="dapat_2_isi" data-editable-type="text">Langkah demi langkah, selesai sekitar 10 menit.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]" data-editable="dapat_3_judul" data-editable-type="text">Video tutorial admin</p><p class="text-[13.5px] text-slate-500" data-editable="dapat_3_isi" data-editable-type="text">Cara mengatur template, akses, dan riwayat kontrak.</p></div></li>
+</ul>
+<div class="mt-7 border-t border-slate-200 pt-6">
+<div class="flex flex-wrap items-end gap-3">
+<span class="font-head text-[2.4rem] font-extrabold leading-none text-[#0F172A] sm:text-[2.8rem]" data-editable="rp129000" data-editable-type="text">Rp129.000</span>
+<span class="pb-1 text-[15px] text-slate-400 line-through" data-editable="rp249000" data-editable-type="text">Rp249.000</span>
+<span class="mb-1 rounded bg-[#0F766E]/10 px-2 py-1 text-[11.5px] font-bold text-[#0F766E]" data-editable="hemat" data-editable-type="text">Hemat Rp120.000</span>
+</div>
+<p class="mt-3 text-[13.5px] text-slate-500" data-editable="catatan_harga" data-editable-type="text">Sekali bayar · Tanpa langganan · Data tetap di akun Google Anda</p>
+<a class="btn-accent mt-7 block w-full rounded-lg px-6 py-4 text-center text-[16px] font-bold text-[#3B1E00]" data-editable="cta_text" data-editable-type="text" href="https://lynk.id/hrlabhub/zo69zv9qg5zy/checkout">Ambil Sekarang</a>
+<p class="mt-3 flex items-center justify-center gap-1.5 text-center text-[12px] text-slate-500" data-editable="catatan_bayar" data-editable-type="text">
+<svg class="shrink-0" fill="none" height="13" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="13"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            Pembayaran diproses aman melalui Lynk.id
+          </p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" data-editable="bg_color" data-editable-type="color" data-section-id="sec_8_56d46495" id="faq">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow">FAQ</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl" data-editable="judul_faq" data-editable-type="text">Pertanyaan yang sering muncul.</h2>
+</div>
+<div class="mt-9 space-y-3">
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30" open="">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Saya tidak bisa coding. Bisa pasang sendiri?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_1_a" data-editable-type="text">Bisa. Instalasi cukup mengikuti panduan PDF, sekitar 10 menit, tanpa menulis kode.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Apakah data karyawan saya aman?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_2_a" data-editable-type="text">Aplikasi berjalan di akun Google Anda sendiri. Data dan dokumen tersimpan di sana, dan penjual tidak memiliki akses.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Template kontrak saya masih file Word. Bisa?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_3_a" data-editable-type="text">Bisa, setelah dikonversi ke Google Docs (File &gt; Save as Google Docs). Setelah itu tinggal tambahkan placeholder.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Ada biaya bulanan?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_4_a" data-editable-type="text">Tidak. Ini bukan layanan hosting atau langganan. Sekali bayar, aplikasi berjalan di akun Google Anda.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Bisa dipakai beberapa orang di tim HR?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_5_a" data-editable-type="text">Bisa. Hak akses diatur per email. Jika memakai Gmail, setiap pengguna perlu diberi akses ke file terkait, dan caranya dijelaskan di panduan.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Saya mengelola beberapa perusahaan. Cukup satu aplikasi?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_6_a" data-editable-type="text">Satu instalasi terhubung ke satu sumber data karyawan. Untuk beberapa perusahaan atau entitas, pasang salinan aplikasi terpisah.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Apakah isi template contohnya sudah sesuai aturan hukum?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600" data-editable="faq_7_a" data-editable-type="text">Template contoh hanya contoh format, bukan naskah perjanjian kerja yang sudah ditinjau secara hukum. Isi dan kepatuhan terhadap regulasi ketenagakerjaan menjadi tanggung jawab perusahaan.</p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="bg-white py-16 md:py-20" data-editable="bg_color" data-editable-type="color" data-section-id="sec_8b_disclaimer">
+<div class="mx-auto max-w-3xl px-5">
+<div class="rounded-lg border border-[#F59E0B]/30 bg-[#F59E0B]/[0.06] p-6 md:p-8">
+<h2 class="font-head mb-2 text-[21px] font-bold text-[#0F172A]" data-editable="judul_disclaimer" data-editable-type="text">⚠️ Wajib dibaca sebelum membeli</h2>
+<p class="mb-6 text-[14px] text-slate-600" data-editable="sub_disclaimer" data-editable-type="text">Supaya Anda yakin aplikasi ini sesuai dengan kebutuhan.</p>
+<ul class="space-y-3 text-[14px] leading-relaxed text-slate-700">
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_1" data-editable-type="text">Butuh akun Google (Workspace perusahaan atau Gmail). Aplikasi dipasang dan berjalan di Google Sheets + Apps Script milik Anda sendiri, bukan layanan hosting/langganan.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_2" data-editable-type="text">Data karyawan dan dokumen tersimpan di akun Google Anda. Penjual tidak memiliki akses ke data Anda.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_3" data-editable-type="text">Template harus berformat Google Docs. File Word (.docx) perlu dikonversi dulu (File &gt; Save as Google Docs).</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_4" data-editable-type="text">Template contoh hanya contoh format, bukan naskah perjanjian kerja yang sudah ditinjau secara hukum. Isi dan kepatuhan perjanjian terhadap regulasi ketenagakerjaan menjadi tanggung jawab perusahaan.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_5" data-editable-type="text">Google membatasi jumlah dokumen per hari (± 250/hari untuk Gmail, ± 1.500/hari untuk Workspace). Batas ini ditentukan Google dan bisa berubah.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_6" data-editable-type="text">Satu instalasi terhubung ke satu sumber data karyawan. Untuk beberapa perusahaan/entitas, pasang salinan aplikasi terpisah.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_7" data-editable-type="text">Akun Workspace: jika admin IT memblokir Apps Script, perlu izin dari admin terlebih dahulu.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_8" data-editable-type="text">Gmail dipakai bersama tim: setiap pengguna perlu diberi akses ke file terkait (dijelaskan di panduan).</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span data-editable="disc_9" data-editable-type="text">Instalasi dilakukan sendiri dengan mengikuti panduan PDF (± 10 menit).</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CTA PENUTUP -->
+<section class="hero-bg relative overflow-hidden" data-section-id="sec_9_f3ce87cb">
+<div class="hero-grid pointer-events-none absolute inset-0"></div>
+<div class="relative mx-auto max-w-4xl px-5 py-16 text-center md:py-24">
+<h2 class="font-head text-[1.8rem] font-extrabold leading-tight text-white sm:text-4xl" data-editable="judul_penutup" data-editable-type="text">Kontrak berikutnya, <span class="grad-text">cukup sekali klik.</span></h2>
+<p class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[16.5px]" data-editable="isi_penutup" data-editable-type="text">Berhenti copy-paste data karyawan. Biarkan aplikasi yang mengisi, Anda tinggal cek dan kirim untuk ditandatangani.</p>
+<div class="mt-7 flex items-end justify-center gap-3">
+<span class="pb-1 text-[16px] text-slate-400 line-through" data-editable="harga_coret_penutup" data-editable-type="text">Rp249.000</span>
+<span class="font-head text-[2.4rem] font-extrabold leading-none text-white" data-editable="harga_penutup" data-editable-type="text">Rp129.000</span>
+</div>
+<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+<a class="btn-accent w-full rounded-lg px-7 py-4 text-[15px] font-bold text-[#3B1E00] sm:w-auto" data-editable="cta_text" data-editable-type="text" href="https://lynk.id/hrlabhub/zo69zv9qg5zy/checkout">Ambil PKWT/PKWTT Generator</a>
+<a class="w-full rounded-lg border border-white/20 bg-white/5 px-6 py-4 text-[15px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10 sm:w-auto" data-editable="btn_1_text" data-editable-type="text" href="#video" data-scroll="sec_5_1e467509">Tonton preview dulu</a>
+</div>
+<p class="mt-6 text-[12.5px] text-slate-400" data-editable="catatan_penutup" data-editable-type="text">Sekali bayar · Instalasi ± 10 menit · Tanpa coding</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#051312] py-10" data-editable="bg_color" data-editable-type="color" data-section-id="sec_10_19c8b4e5">
+<div class="mx-auto flex max-w-6xl flex-col gap-5 px-5 sm:flex-row sm:items-center sm:justify-between">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../">
+<svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg>
+<span class="font-head text-[14px] font-bold text-white" data-editable="footer_brand" data-editable-type="text">HR Lab Hub</span>
+</a>
+<p class="text-[12.5px] leading-relaxed text-slate-500" data-editable="footer_text" data-editable-type="text">Template digital untuk tim HR · @hrlabhub · Bukan layanan konsultasi hukum.</p>
+</div>
+</footer>
+<script>
+(function(){
+  function go(e){
+    var el=e.target.closest('[data-scroll]'); if(!el) return;
+    var id=el.getAttribute('data-scroll');
+    var t=document.querySelector('[data-section-id="'+id+'"]')||document.getElementById(el.getAttribute('href').slice(1));
+    if(!t) return;
+    e.preventDefault();
+    t.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.addEventListener('click',go,true);
+})();
+</script>
+</body>
+</html>
