@@ -63,6 +63,37 @@
   [x-cloak] { display: none !important; }
   .focus-ring:focus-visible { outline: 2px solid #006070; outline-offset: 3px; }
 </style>
+<!-- META PIXEL: HR LAB HUB Web (1855229635670334) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1855229635670334');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'HR Lab Hub Landing Page', content_category: 'Landing Page'});
+
+// Lacak klik tombol di kartu produk (Beli di Lynk.id / Download Gratis)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('#produk article a');
+  if (!a || !window.fbq) return;
+  var label = (a.textContent || '').trim().toLowerCase();
+  if (label.indexOf('detail') !== -1) return; // abaikan "Lihat detail produk"
+  var card = a.closest('article');
+  var h3 = card.querySelector('h3');
+  var name = h3 ? h3.textContent.trim() : 'Produk';
+  var m = (card.textContent || '').match(/Rp\s?([\d.]+)/);
+  var price = m ? parseInt(m[1].replace(/\./g, ''), 10) : 0;
+  if (label.indexOf('gratis') !== -1 || label.indexOf('download') !== -1) {
+    fbq('track', 'Lead', {content_name: name, value: 0, currency: 'IDR'});
+  } else {
+    fbq('track', 'InitiateCheckout', {content_name: name, content_type: 'product', value: price, currency: 'IDR'});
+  }
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1855229635670334&ev=PageView&noscript=1"/></noscript>
+<!-- END META PIXEL -->
 </head>
 
 <body class="bg-white text-ink antialiased" x-data="app()">
