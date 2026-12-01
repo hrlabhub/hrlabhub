@@ -48,6 +48,32 @@
   details[open] summary .chev{transform:rotate(180deg)}
   details[open] summary{color:#0F766E}
 </style>
+<!-- META PIXEL: HR LAB HUB Web (1855229635670334) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1855229635670334');
+fbq('track', 'PageView');
+var HRLAB_PRODUK = {content_name: 'PKWT/PKWTT Generator', content_type: 'product', value: 129000, currency: 'IDR'};
+fbq('track', 'ViewContent', HRLAB_PRODUK);
+
+// Klik tombol ke Lynk.id: kirim InitiateCheckout dulu, lalu pindah halaman setelah ±300 ms
+// supaya event sempat terkirim sebelum browser meninggalkan halaman ini.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="lynk.id"]');
+  if (!a || !window.fbq) return;
+  fbq('track', 'InitiateCheckout', HRLAB_PRODUK);
+  if (a.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+  e.preventDefault();
+  var href = a.href;
+  setTimeout(function () { window.location.href = href; }, 300);
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1855229635670334&ev=PageView&noscript=1"/></noscript>
+<!-- END META PIXEL -->
 </head>
 <body class="antialiased">
 
