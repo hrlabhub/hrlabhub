@@ -105,6 +105,11 @@ Semua produk
 <p class="mt-6 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[17px]" data-editable="sub_hero" data-editable-type="text">
         Filter spreadsheet, hitung karyawan baru dan resign, cek kontrak yang mau habis, salin ke slide. Setiap akhir bulan, berulang. Padahal manajemen menilai HR bukan hanya dari kebijakannya, tapi juga dari seberapa cepat dan akurat data karyawan bisa disajikan.
       </p>
+<div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+<a class="btn-accent rounded-lg px-7 py-4 text-center text-[16px] font-bold text-[#3B1E00]" href="https://lynk.id/hrlabhub/ddry1npew2w1/checkout">Ambil Sekarang · Rp49.000</a>
+<a class="rounded-lg border border-white/25 px-7 py-4 text-center text-[15px] font-semibold text-white hover:bg-white/10" href="#video" data-scroll="sec_5_hrd_video">Lihat demo ↓</a>
+</div>
+<p class="mt-3 text-[13px] text-slate-300"><span class="line-through text-slate-500">Rp149.000</span> · Sekali bayar · Tanpa langganan · Pasang ±15 menit</p>
 </div>
 <div class="lg:col-span-5">
 <p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-400" data-editable="label_kalimat" data-editable-type="text">Pertanyaan yang datang mendadak</p>
@@ -462,6 +467,25 @@ Semua produk
     t.scrollIntoView({behavior:'smooth',block:'start'});
   }
   document.addEventListener('click',go,true);
+})();
+</script>
+<!-- STICKY CTA (HP) -->
+<div id="stickyCta" class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#051312]/95 px-4 py-3 backdrop-blur transition-transform duration-300 translate-y-full md:hidden">
+<div class="mx-auto flex max-w-6xl items-center justify-between gap-3">
+<div class="leading-tight"><div class="text-[11px] text-slate-400 line-through">Rp149.000</div><div class="text-[17px] font-extrabold text-white">Rp49.000 <span class="text-[11px] font-medium text-slate-400">sekali bayar</span></div></div>
+<a class="btn-accent rounded-lg px-5 py-3 text-[15px] font-bold text-[#3B1E00]" href="https://lynk.id/hrlabhub/ddry1npew2w1/checkout">Ambil Sekarang</a>
+</div>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('stickyCta'); if(!bar) return;
+  var offer=document.getElementById('penawaran');
+  function upd(){
+    var y=window.scrollY||0, hide=false;
+    if(offer){var r=offer.getBoundingClientRect(); hide=r.top<window.innerHeight && r.bottom>0;}
+    bar.classList.toggle('translate-y-full', y<500 || hide);
+  }
+  window.addEventListener('scroll',upd,{passive:true}); upd();
 })();
 </script>
 </body>
