@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23f7cb5f'/%3E%3Crect x='19' y='4' width='12' height='32' rx='6' transform='rotate(18 25 20)' fill='%23f7cb5f'/%3E%3C/svg%3E">
+<title>Career Quest: Nexus | HR Lab Hub</title>
+<meta content="Petualangan eksplorasi karier untuk pelajar, mahasiswa, dan fresh graduate: kenali gaya kerjamu, temukan minatmu, dan jelajahi 54 peran di 6 kota Careerverse. Dari HP, sekitar 20 menit." name="description"/>
+<meta property="og:title" content="Career Quest: Nexus · Petualangan eksplorasi karier"/>
+<meta property="og:description" content="Kenali gaya kerjamu, temukan minatmu, dan jelajahi 54 peran nyata di Careerverse."/>
+<meta property="og:image" content="https://hrlabhub.github.io/career-quest/assets/art/screen02.webp"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#F6F8FC;color:#17243B;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,.font-head{font-family:'Rubik',system-ui,sans-serif;letter-spacing:-0.01em}
+  .hero-bg{background-color:#0E1626;background-image:linear-gradient(180deg,rgba(14,22,38,.94) 0%,rgba(14,22,38,.80) 45%,rgba(14,22,38,.96) 100%),url("https://hrlabhub.github.io/career-quest/assets/art/screen01.webp");background-size:cover;background-position:center 35%}
+  .navy-bg{background:radial-gradient(120% 70% at 50% 0%,#2B3F66,#17243B 60%,#0E1626)}
+  .chamfer{clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+  .btn-accent{background:linear-gradient(to bottom,#F7C948 0 calc(100% - 5px),#C8981C calc(100% - 5px));color:#0E1626;transition:transform .15s ease,filter .15s ease}
+  .btn-accent:hover{filter:brightness(1.05);transform:translateY(-1px)}
+  .btn-accent:active{transform:translateY(1px)}
+  .card-hover{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .card-hover:hover{transform:translateY(-3px);box-shadow:0 22px 45px -28px rgba(23,36,59,.4);border-color:rgba(57,184,165,.5)}
+  .grad-text{background-image:linear-gradient(100deg,#7EE8D8 0%,#F7C948 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:#1F8F7F}
+  .ico{display:flex;height:44px;width:44px;align-items:center;justify-content:center;background:rgba(57,184,165,.14);color:#1F8F7F}
+  details summary::-webkit-details-marker{display:none}
+  details summary{list-style:none}
+  details summary .chev{transition:transform .2s ease}
+  details[open] summary .chev{transform:rotate(180deg)}
+  details[open] summary{color:#1F8F7F}
+</style>
+<!-- META PIXEL: HR LAB HUB Web (1855229635670334) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1855229635670334');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'Career Quest: Nexus', content_category: 'Product Landing Page', content_type: 'product'});
+
+// Lacak klik tombol checkout Lynk.id
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[data-checkout]');
+  if (!a || !window.fbq) return;
+  fbq('track', 'InitiateCheckout', {content_name: 'Career Quest: Nexus', content_type: 'product', currency: 'IDR'});
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1855229635670334&ev=PageView&noscript=1"/></noscript>
+<!-- END META PIXEL -->
+</head>
+<body class="antialiased">
+
+<!-- HERO: PAIN HOOK -->
+<section class="hero-bg relative overflow-hidden" data-section-id="sec_1_cqn_hero" id="top">
+<div class="relative mx-auto max-w-6xl px-5 pt-5 sm:pt-6">
+<nav aria-label="Navigasi" class="flex items-center justify-between gap-4">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../">
+<svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg>
+<span class="font-head text-[14px] font-bold text-white">HR Lab Hub</span>
+</a>
+<a class="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-4 text-[13px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10" href="../#produk">
+<svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24" width="14"><path d="m15 18-6-6 6-6"></path></svg>
+Semua produk
+</a>
+</nav>
+</div>
+<div class="relative mx-auto max-w-6xl px-5 pb-16 pt-10 sm:pb-20 sm:pt-12 md:pb-24 md:pt-14">
+<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+<div class="lg:col-span-7">
+<div class="chamfer mb-6 inline-flex items-center gap-2 border border-white/15 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7EE8D8] sm:text-[12px]">
+<span class="h-1.5 w-1.5 rotate-45 bg-[#F7C948]"></span>
+        Career Quest: Nexus
+      </div>
+<h1 class="font-head text-[2.1rem] font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-[3.3rem]">
+        Ditanya “mau jadi apa?”, jawabanmu masih <span class="grad-text">“belum tahu”?</span>
+</h1>
+<p class="mt-6 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[17px]">
+        Jurusan harus dipilih, CV harus dikirim, padahal kamu sendiri belum yakin cocoknya di mana. Tes minat terasa membosankan, info karier tercecer di media sosial, dan semua orang punya saran yang berbeda. Wajar kalau bingung. Yang belum ada hanya peta untuk mulai.
+      </p>
+</div>
+<div class="lg:col-span-5">
+<p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-400">Pertanyaan yang sering mampir di kepala</p>
+<div class="space-y-3 text-[14.5px] text-slate-100">
+<div class="chamfer border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur">“Aku lebih cocok kerja sama orang, data, atau bikin sesuatu?”</div>
+<div class="chamfer ml-6 border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur">“Lulusan jurusanku nanti bisa kerja jadi apa aja, sih?”</div>
+<div class="chamfer border border-[#F7C948]/50 bg-[#F7C948]/10 px-5 py-4 backdrop-blur">“Kok kayaknya semua orang udah tahu mau ke mana, cuma aku yang belum?”</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MASALAH: 6 ASPEK -->
+<section class="scroll-mt-20 bg-[#F6F8FC] py-16 md:py-24" data-section-id="sec_2_cqn_masalah" id="masalah">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Masalahnya</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Bingung soal karier itu bukan karena kamu kurang pintar.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]">Masalahnya, cara yang biasa dipakai untuk “mengenal diri” jarang menyenangkan, jarang jelas, dan jarang menghubungkan hasilnya ke pekerjaan yang benar-benar ada.</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><circle cx="12" cy="12" r="9"></circle><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Arah</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Tidak tahu mulai dari mana</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Pilihan jurusan dan pekerjaan terlalu banyak. Tanpa titik awal, keputusan besar akhirnya diambil karena ikut teman atau sekadar “yang penting masuk”.</p>
+</div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><rect height="18" rx="1" width="14" x="5" y="3"></rect><path d="M9 8h6M9 12h6M9 16h3"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Pengalaman</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Tes minat yang bikin ngantuk</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Ratusan soal di lembar jawaban, dikerjakan sambil bosan. Saat fokus sudah habis, jawaban yang keluar pun asal pilih.</p>
+</div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><path d="M4 7V4h16v3"></path><path d="M9 20h6"></path><path d="M12 4v16"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Pemahaman</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Hasilnya cuma kode dan angka</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Dapat tiga huruf atau grafik, lalu selesai. Artinya apa buat keseharianmu, dan langkah berikutnya apa, tidak pernah benar-benar dijelaskan.</p>
+</div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><rect height="14" rx="1" width="20" x="2" y="7"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Dunia kerja</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Pekerjaan nyata tidak terlihat</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Kamu tahu dokter, guru, dan programmer. Tapi Supply Chain Planner, UX Researcher, atau HSE Officer? Sehari-harinya ngapain dan masuknya lewat mana?</p>
+</div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><path d="M2 12h4l3-9 6 18 3-9h4"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Jurusan</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Jurusan dan pekerjaan tidak nyambung</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Sudah di jurusan tertentu tapi tidak tahu pintu mana yang terbuka. Atau sebaliknya, tertarik satu peran tapi tidak tahu harus belajar apa dulu.</p>
+</div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6">
+<div class="ico chamfer mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="20"><rect height="14" rx="1" width="20" x="2" y="5"></rect><path d="M2 10h20"></path><path d="M6 15h4"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#1F8F7F]">Akses</p>
+<h3 class="font-head mt-1 text-[17px] font-bold text-[#17243B]">Konsultasi karier tidak selalu terjangkau</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Sesi dengan konselor atau psikolog butuh biaya dan jadwal. Banyak yang akhirnya tidak pernah punya kesempatan memetakan dirinya sama sekali.</p>
+</div>
+</div>
+<div class="chamfer mt-10 bg-[#17243B] px-6 py-6 md:px-8">
+<p class="text-[15px] leading-relaxed text-slate-200 sm:text-[17px]">Pilihan jurusan dan pekerjaan pertama menentukan bertahun-tahun ke depan. Tapi waktu yang benar-benar dipakai untuk mengenal diri sebelum memilih sering kali <span class="font-bold text-[#F7C948]">hanya sebentar</span>, bahkan tidak ada sama sekali.</p>
+</div>
+</div>
+</section>
+
+<!-- SOLUSI -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" data-section-id="sec_2b_cqn_solusi" id="solusi">
+<div class="mx-auto max-w-6xl px-5">
+<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+<div class="lg:col-span-7">
+<p class="eyebrow">Solusinya</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Kenali dirimu lewat petualangan, bukan lembar soal.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]"><span class="font-head font-bold text-[#17243B]">Career Quest: Nexus</span> adalah petualangan eksplorasi karier di Careerverse, sebuah semesta pixel yang kamu jelajahi dari HP. Dalam empat chapter, kamu mengenali gaya kerjamu, menemukan dunia minat yang menyalakanmu, lalu menjelajahi 54 peran nyata di 6 kota. Di akhir, kamu pulang membawa Passport dan laporan lengkap.</p>
+<div class="mt-8 overflow-hidden border border-slate-200">
+<div class="grid grid-cols-2 bg-[#17243B] px-5 py-3 text-[12px] font-bold uppercase tracking-[0.12em] sm:px-6">
+<span class="text-slate-400">Biasanya</span><span class="text-[#F7C948]">Di Career Quest</span>
+</div>
+<div class="divide-y divide-slate-200 text-[14px] leading-relaxed sm:text-[14.5px]">
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Ratusan soal di lembar jawaban</span><span class="font-semibold text-[#17243B]">Sinyal singkat di sepanjang petualangan, diselingi mini game</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Hasil berupa kode yang sulit dibaca</span><span class="font-semibold text-[#17243B]">Character Card dan Interest Card dengan penjelasan yang mudah dipahami</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Daftar nama profesi tanpa konteks</span><span class="font-semibold text-[#17243B]">54 peran lengkap dengan keseharian, skill, dan jalur masuknya</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Jurusan dan pekerjaan terasa terpisah</span><span class="font-semibold text-[#17243B]">Peta Jurusan: peran mana yang lazim dari jurusanmu</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Selesai tes, hasilnya dilupakan</span><span class="font-semibold text-[#17243B]">Passport yang bisa dibagikan dan laporan lengkap ke emailmu</span></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="chamfer mx-auto max-w-[320px] overflow-hidden border-4 border-[#17243B] bg-[#0E1626]">
+<img alt="Ilustrasi Careerverse dengan menara The Nexus" class="block aspect-[941/1672] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/screen02.webp"/>
+</div>
+<p class="mt-3 text-center text-xs text-slate-500">The Nexus, gerbang menuju Careerverse</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4 CHAPTER -->
+<section class="navy-bg scroll-mt-20 py-16 md:py-24" data-section-id="sec_3_cqn_chapter" id="cara-kerja">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow !text-[#7EE8D8]">Perjalananmu</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-white sm:text-4xl">Empat chapter, satu peta karier milikmu.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-300 sm:text-[16px]">Progres tersimpan otomatis. Berhenti kapan saja, lalu lanjutkan dengan kode aksesmu.</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+<div class="chamfer overflow-hidden border border-white/10 bg-[#22334F]">
+<img alt="" class="aspect-[4/3] w-full object-cover object-top" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/screen04.webp"/>
+<div class="p-5">
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#F7C948]">Chapter 1 · ± 6 menit</p>
+<h3 class="font-head mt-1 text-[19px] font-bold text-white">The Origin</h3>
+<p class="mt-2 text-[14px] leading-relaxed text-slate-300">Naiki tangga Nexus dan jawab 24 sinyal: pilih kata yang paling kamu dan paling bukan kamu. Hasilnya, Character Card: satu dari 20 archetype Nexplorer.</p>
+</div>
+</div>
+<div class="chamfer overflow-hidden border border-white/10 bg-[#22334F]">
+<img alt="" class="aspect-[4/3] w-full object-cover object-top" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/screen05.webp"/>
+<div class="p-5">
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#F7C948]">Chapter 2 · ± 5 menit</p>
+<h3 class="font-head mt-1 text-[19px] font-bold text-white">The Awakening</h3>
+<p class="mt-2 text-[14px] leading-relaxed text-slate-300">Nyalakan kristal kompas dengan 20 percikan. Hasilnya, Interest Card: tiga dunia minat teratasmu dan Spark yang memadukan keduanya.</p>
+</div>
+</div>
+<div class="chamfer overflow-hidden border border-white/10 bg-[#22334F]">
+<img alt="" class="aspect-[4/3] w-full object-cover object-top" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/screen06.webp"/>
+<div class="p-5">
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#F7C948]">Chapter 3 · sesuai waktumu</p>
+<h3 class="font-head mt-1 text-[19px] font-bold text-white">The Multiverse</h3>
+<p class="mt-2 text-[14px] leading-relaxed text-slate-300">Jelajahi 6 kota, 18 organisasi, dan 54 peran. Lihat mana yang dekat dengan minatmu, lalu simpan 3 sampai 5 peran ke ransel.</p>
+</div>
+</div>
+<div class="chamfer overflow-hidden border border-white/10 bg-[#22334F]">
+<img alt="" class="aspect-[4/3] w-full object-cover object-top" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/screen07.webp"/>
+<div class="p-5">
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#F7C948]">Chapter 4 · ± 3 menit</p>
+<h3 class="font-head mt-1 text-[19px] font-bold text-white">The Next Chapter</h3>
+<p class="mt-2 text-[14px] leading-relaxed text-slate-300">Perjalananmu diputar ulang sebagai video penutup. Lalu kamu mendapat Nexplorer Passport dan laporan lengkap di email.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- YANG DIDAPAT: ARCHETYPE + DUNIA + KOTA -->
+<section class="bg-white py-16 md:py-24" data-section-id="sec_4_cqn_hasil" id="hasil">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Yang kamu temukan</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Bukan sekadar label. Penjelasan yang bisa kamu pakai.</h2>
+</div>
+
+<div class="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
+<div class="lg:col-span-7">
+<h3 class="font-head text-[19px] font-bold text-[#17243B]">20 archetype Nexplorer</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Character Card-mu menjelaskan yang orang lihat darimu, apa yang mendorongmu, area tumbuhmu, dan lingkungan tempat kamu cenderung berkembang.</p>
+<div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+<figure class="chamfer overflow-hidden bg-[#17243B]"><img alt="Archetype The Summit Seeker" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/profile01.webp"/><figcaption class="px-3 py-2 text-[12.5px] font-semibold text-white">The Summit Seeker</figcaption></figure>
+<figure class="chamfer overflow-hidden bg-[#17243B]"><img alt="Archetype The Welcomer" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/profile06.webp"/><figcaption class="px-3 py-2 text-[12.5px] font-semibold text-white">The Welcomer</figcaption></figure>
+<figure class="chamfer overflow-hidden bg-[#17243B]"><img alt="Archetype The Deep Thinker" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/profile10.webp"/><figcaption class="px-3 py-2 text-[12.5px] font-semibold text-white">The Deep Thinker</figcaption></figure>
+<figure class="chamfer overflow-hidden bg-[#17243B]"><img alt="Archetype The Precisionist" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/profile16.webp"/><figcaption class="px-3 py-2 text-[12.5px] font-semibold text-white">The Precisionist</figcaption></figure>
+</div>
+<p class="mt-3 text-xs text-slate-500">4 dari 20 archetype.</p>
+</div>
+<div class="lg:col-span-5">
+<h3 class="font-head text-[19px] font-bold text-[#17243B]">6 dunia minat</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Interest Card-mu menunjukkan tiga dunia teratas, persentase tiap dunia, tempat yang layak dijelajahi, dan satu hal kecil untuk dicoba minggu ini.</p>
+<div class="mt-5 grid grid-cols-2 gap-3 text-[14px]">
+<div class="chamfer border-b-4 border-[#F27D52] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Makers</p><p class="text-[12.5px] text-slate-500">Merakit, memperbaiki, kerja lapangan</p></div>
+<div class="chamfer border-b-4 border-[#8FB4F0] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Thinkers</p><p class="text-[12.5px] text-slate-500">Riset, data, teka-teki logika</p></div>
+<div class="chamfer border-b-4 border-[#B48CF0] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Creators</p><p class="text-[12.5px] text-slate-500">Desain, menulis, musik</p></div>
+<div class="chamfer border-b-4 border-[#39B8A5] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Connectors</p><p class="text-[12.5px] text-slate-500">Mengajar, mendengar, membantu</p></div>
+<div class="chamfer border-b-4 border-[#F7C948] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Leaders</p><p class="text-[12.5px] text-slate-500">Memimpin, meyakinkan, bisnis</p></div>
+<div class="chamfer border-b-4 border-[#7CC85A] bg-[#F6F8FC] px-4 py-3"><p class="font-head font-bold text-[#17243B]">The Organizers</p><p class="text-[12.5px] text-slate-500">Mengatur, angka, ketelitian</p></div>
+</div>
+</div>
+</div>
+
+<div class="mt-14">
+<h3 class="font-head text-[19px] font-bold text-[#17243B]">6 kota, 54 peran nyata</h3>
+<p class="mt-2 max-w-2xl text-[14.5px] leading-relaxed text-slate-600">Setiap peran punya penjelasan keseharian, skill yang dipakai, lingkungan kerja, jalur masuk, dan nama lowongan yang bisa kamu cari. Pilih rumpun jurusanmu, dan Peta Jurusan menandai peran yang lazim dari jurusan itu.</p>
+<div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city01.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Circuit Spire</p><p class="text-[11.5px] text-[#7EE8D8]">Teknologi</p></div></div>
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city02.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Prism Bay</p><p class="text-[11.5px] text-[#7EE8D8]">Kreatif</p></div></div>
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city03.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Venture Port</p><p class="text-[11.5px] text-[#7EE8D8]">Bisnis</p></div></div>
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city04.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Forge Peaks</p><p class="text-[11.5px] text-[#7EE8D8]">Industri</p></div></div>
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city05.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Golden Ledger</p><p class="text-[11.5px] text-[#7EE8D8]">Keuangan</p></div></div>
+<div class="chamfer relative overflow-hidden bg-[#17243B]"><img alt="" class="aspect-[3/4] w-full object-cover" loading="lazy" src="https://hrlabhub.github.io/career-quest/assets/art/city06.webp"/><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E1626] to-transparent px-3 pb-3 pt-10"><p class="font-head text-[14px] font-bold text-white">Haven Commons</p><p class="text-[11.5px] text-[#7EE8D8]">Layanan publik</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FITUR -->
+<section class="scroll-mt-20 bg-[#F6F8FC] py-16 md:py-24" data-section-id="sec_5_cqn_fitur" id="fitur">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Kenapa beda</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Dibuat supaya kamu betah sampai selesai.</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M3 21l6-6M14 4l6 6-9 9H5v-6z"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Petualangan, bukan ujian</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Cerita, ilustrasi pixel, dan musik membawamu dari menara Nexus sampai kota-kota Careerverse. Kamu menjelajah, bukan mengisi formulir.</p></div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><rect height="12" rx="2" width="20" x="2" y="6"></rect><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Mini game di sela checkpoint</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Stair Dash, Block Stacker, Lantern Rush, dan lainnya. Tidak dinilai, bisa dilewati, cukup untuk menyegarkan fokus.</p></div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M13 2 3 14h9l-1 8 10-12h-9z"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Singkat dan jujur</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Pilih dengan reaksi pertama. Tidak ada jawaban benar atau salah, dan semua pilihannya sifat yang positif.</p></div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M2 20h20M5 20V8l7-4 7 4v12M9 20v-6h6v6"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Peta Jurusan</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Pilih rumpun jurusanmu dari 16 pilihan, termasuk SMA/SMK. Peran ditandai: jalur umum dari jurusanmu, terbuka untuk jurusanmu, atau perlu pendidikan khusus.</p></div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M9 7h6M9 11h6M9 15h3"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Passport dan laporan lengkap</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Nexplorer Passport berupa gambar siap dibagikan, plus laporan berisi semua hasil dan isi ranselmu langsung ke email.</p></div>
+<div class="card-hover chamfer border border-slate-200 bg-white p-6"><div class="ico chamfer mb-4 !h-10 !w-10"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M12 18h.01"></path></svg></div><h3 class="font-head text-[16.5px] font-bold text-[#17243B]">Dari HP, bisa dicicil</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Dirancang untuk HP, tersedia dalam Bahasa Indonesia dan Inggris. Progres tersimpan otomatis, masuk lagi cukup dengan kode akses.</p></div>
+</div>
+</div>
+</section>
+
+<!-- COCOK UNTUK -->
+<section class="bg-white py-16 md:py-24" data-section-id="sec_6_cqn_cocok">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Sebelum membeli</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Untuk siapa Career Quest?</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+<div class="chamfer border border-slate-200 bg-[#F6F8FC] p-6">
+<h3 class="font-head mb-4 font-bold text-[#17243B]">Cocok untuk…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Siswa SMA/SMK yang sedang memilih jurusan kuliah atau jalur setelah lulus</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Mahasiswa yang ingin tahu ke mana jurusannya bisa membawa</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Fresh graduate yang bingung mulai melamar posisi apa</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Guru BK, orang tua, atau komunitas yang ingin memberi pengalaman eksplorasi karier</span></li>
+</ul>
+</div>
+<div class="chamfer border border-slate-200 bg-[#F6F8FC] p-6">
+<h3 class="font-head mb-4 font-bold text-[#17243B]">Kurang cocok jika kamu…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-600">
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span>Membutuhkan hasil tes psikologi resmi untuk syarat sekolah, beasiswa, atau rekrutmen</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span>Membutuhkan konseling karier personal dengan konselor atau psikolog</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">—</span><span>Mencari daftar lowongan kerja yang sedang dibuka</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PENAWARAN -->
+<section class="navy-bg scroll-mt-20 py-16 md:py-24" data-section-id="sec_7_cqn_penawaran" id="penawaran">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow !text-[#7EE8D8]">Kode akses</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-white sm:text-4xl">Satu kode, satu perjalanan lengkap.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-300 sm:text-[16px]">Setelah pembayaran, kode akses dikirim otomatis ke emailmu. Masukkan kodenya di aplikasi, dan perjalananmu dimulai.</p>
+</div>
+<div class="chamfer mt-10 bg-white p-6 sm:p-10">
+<div class="chamfer inline-flex items-center gap-2 bg-[#F7C948]/20 px-3 py-1.5 text-[11.5px] font-bold uppercase tracking-[0.1em] text-[#8A6410]">
+<span class="h-1.5 w-1.5 rotate-45 bg-[#C8981C]"></span>
+          Yang kamu dapatkan
+        </div>
+<h3 class="font-head mt-5 text-[22px] font-bold text-[#17243B]">Career Quest: Nexus</h3>
+<ul class="mt-5 space-y-4 text-[14.5px] leading-relaxed text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">Akses 4 chapter selama 90 hari</p><p class="text-[13.5px] text-slate-500">The Origin, The Awakening, The Multiverse, dan The Next Chapter.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">Character Card</p><p class="text-[13.5px] text-slate-500">Satu dari 20 archetype Nexplorer, lengkap dengan penjelasannya.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">Interest Card</p><p class="text-[13.5px] text-slate-500">Tiga dunia minat teratas, peta percikan, dan Spark-mu.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">54 peran + Peta Jurusan</p><p class="text-[13.5px] text-slate-500">Keseharian, skill, jalur masuk, dan nama lowongan untuk dicari. Simpan favoritmu ke ransel.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">Nexplorer Passport dan laporan lengkap</p><p class="text-[13.5px] text-slate-500">Gambar siap dibagikan, plus laporan perjalanan yang dikirim ke emailmu.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewBox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#17243B]">Komunitas Discord Career Quest</p><p class="text-[13.5px] text-slate-500">Tempat bertanya dan ngobrol soal hasilmu dengan Nexplorer lain.</p></div></li>
+</ul>
+<div class="mt-7 border-t border-slate-200 pt-6">
+<p class="text-[13.5px] text-slate-500">1 kode untuk 1 orang · Berlaku 90 hari sejak pertama dipakai · Dari HP atau laptop</p>
+<a class="btn-accent chamfer mt-6 block w-full px-6 py-4 text-center font-head text-[16px] font-extrabold uppercase tracking-[0.04em]" data-checkout="" href="https://lynk.id/hrlabhub">Dapatkan Kode Akses</a>
+<p class="mt-3 flex items-center justify-center gap-1.5 text-center text-[12px] text-slate-500">
+<svg class="shrink-0" fill="none" height="13" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="13"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            Pembayaran diproses aman melalui Lynk.id
+          </p>
+<p class="mt-4 text-center text-[13px] text-slate-500">Sudah punya kode? <a class="font-semibold text-[#1F8F7F] underline" href="https://hrlabhub.github.io/career-quest/">Masuk ke Career Quest</a></p>
+</div>
+</div>
+<div class="chamfer mt-5 border border-white/15 bg-white/5 px-6 py-5 text-[14px] leading-relaxed text-slate-200">
+<p><span class="font-head font-bold text-[#F7C948]">Untuk guru BK, orang tua, atau komunitas:</span> kamu bisa membeli beberapa kode dalam satu pesanan. Semua kode dikirim ke email pembeli, lalu bagikan satu kode untuk setiap orang.</p>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="scroll-mt-20 bg-[#F6F8FC] py-16 md:py-24" data-section-id="sec_8_cqn_faq" id="faq">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow">FAQ</p>
+<h2 class="font-head mt-3 text-[1.75rem] font-bold leading-tight text-[#17243B] sm:text-4xl">Pertanyaan yang sering muncul.</h2>
+</div>
+<div class="mt-9 space-y-3">
+<details class="chamfer border border-slate-200 bg-white px-5 py-4" open="">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Apakah ini tes psikologi?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Bukan. Career Quest adalah petualangan eksplorasi karier. Sinyal dan percikannya disusun orisinal oleh HR Lab Hub untuk membantu kamu merefleksikan diri. Hasilnya menggambarkan kecenderungan dan minatmu saat ini, bukan kemampuan, bukan diagnosis, dan bukan ramalan karier. Untuk keputusan penting, diskusikan juga dengan guru BK, konselor, atau orang yang kamu percaya.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Berapa lama sampai selesai?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Chapter 1 sekitar 6 menit, Chapter 2 sekitar 5 menit, dan video Chapter 4 sekitar 3 menit. Chapter 3 bebas, sesuai berapa lama kamu ingin menjelajah. Semuanya bisa dicicil.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Kalau berhenti di tengah jalan?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Progresmu tersimpan otomatis. Masuk lagi cukup dengan kode akses, dan kamu langsung dibawa ke titik terakhir.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Satu kode untuk berapa orang?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Satu kode untuk satu orang. Kode terikat ke email pertama yang memakainya dan berlaku 90 hari sejak pertama dipakai.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Saya mau membelikan untuk beberapa orang. Bisa?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Bisa. Pesan beberapa kode dalam satu pembelian, dan semua kode dikirim ke email pembeli. Bagikan satu kode untuk setiap orang, lalu masing-masing masuk dengan emailnya sendiri.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Kode akses belum masuk ke email.<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Cek folder spam atau promosi dulu. Kalau tetap tidak ada, tanyakan di Discord Career Quest, nanti kami bantu.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Perlu install aplikasi?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Tidak. Career Quest dibuka langsung di browser HP atau laptop. Kamu hanya butuh koneksi internet dan email aktif.</p>
+</details>
+<details class="chamfer border border-slate-200 bg-white px-5 py-4">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-bold text-[#17243B]">Bagaimana dengan data saya?<svg class="chev shrink-0" fill="none" height="18" stroke="#1F8F7F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Nama dan email dipakai untuk menyimpan progres dan mengirim laporanmu. Jawaban dan hasil disimpan untuk pengembangan Career Quest dengan persetujuanmu. Nama dan email disimpan terpisah dari jawaban dan tidak dibagikan ke pihak lain.</p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="bg-white py-16 md:py-20" data-section-id="sec_8b_cqn_disclaimer">
+<div class="mx-auto max-w-3xl px-5">
+<div class="chamfer border border-[#F7C948]/50 bg-[#F7C948]/[0.08] p-6 md:p-8">
+<h2 class="font-head mb-2 text-[21px] font-bold text-[#17243B]">⚠️ Wajib dibaca sebelum membeli</h2>
+<p class="mb-6 text-[14px] text-slate-600">Supaya kamu tahu persis apa yang kamu dapatkan.</p>
+<ul class="space-y-3 text-[14px] leading-relaxed text-slate-700">
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Career Quest adalah pengalaman eksplorasi karier, bukan tes psikologi klinis dan bukan pengganti konseling profesional.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Sinyal (Chapter 1) dan percikan (Chapter 2) disusun orisinal oleh HR Lab Hub dan masih terus dikembangkan. Gunakan hasilnya untuk refleksi diri, bukan sebagai dasar seleksi sekolah, beasiswa, atau rekrutmen.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Hasil menggambarkan kecenderungan perilaku dan minatmu saat ini. Bukan ukuran kemampuan dan bukan prediksi kecocokan atau keberhasilan karier. Minat bisa berubah seiring kamu mencoba hal baru.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Label seperti “Dekat dengan minatmu” dan label jurusan adalah petunjuk eksplorasi. Label jurusan menunjukkan jalur yang lazim, bukan syarat, dan disusun dari jalur masuk tiap peran, bukan dari data lowongan resmi. Jalur masuk bisa berbeda di tiap institusi.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Kode minat tiap peran merujuk O*NET OnLine (U.S. Department of Labor, CC BY 4.0) untuk okupasi terdekat. Organisasi di Careerverse adalah contoh fiktif.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Satu kode akses untuk satu orang: terikat ke email pertama yang memakainya dan berlaku 90 hari sejak pertama dipakai. Kode yang sudah terikat tidak bisa dipakai dengan email lain.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C8981C]"></span><span>Membutuhkan koneksi internet dan email aktif. Laporan lengkap dikirim otomatis sekali di akhir perjalanan, dan kirim ulang dibatasi.</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CTA PENUTUP -->
+<section class="hero-bg relative overflow-hidden" data-section-id="sec_9_cqn_penutup">
+<div class="relative mx-auto max-w-4xl px-5 py-16 text-center md:py-24">
+<h2 class="font-head text-[1.9rem] font-extrabold leading-tight text-white sm:text-4xl">Masa depanmu tidak harus ditebak. <span class="grad-text">Mulai dijelajahi.</span></h2>
+<p class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[16.5px]">Empat chapter, satu peta karier milikmu. Setiap Nexplorer memulai dari satu langkah kecil.</p>
+<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+<a class="btn-accent chamfer w-full px-8 py-4 font-head text-[15px] font-extrabold uppercase tracking-[0.04em] sm:w-auto" data-checkout="" href="https://lynk.id/hrlabhub">Jadi Nexplorer</a>
+<a class="chamfer w-full border border-white/20 bg-white/5 px-6 py-4 text-[15px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10 sm:w-auto" data-scroll="sec_3_cqn_chapter" href="#cara-kerja">Lihat empat chapternya</a>
+</div>
+<p class="mt-6 text-[12.5px] text-slate-400">Dari HP · Progres tersimpan otomatis · Bahasa Indonesia &amp; Inggris</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#0E1626] py-10" data-section-id="sec_10_cqn_footer">
+<div class="mx-auto flex max-w-6xl flex-col gap-5 px-5 sm:flex-row sm:items-center sm:justify-between">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../">
+<svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg>
+<span class="font-head text-[14px] font-bold text-white">HR Lab Hub</span>
+</a>
+<p class="text-[12.5px] leading-relaxed text-slate-500">Career Quest: Nexus · by HR Lab Hub · <a class="underline hover:text-slate-300" href="https://discord.gg/NRPKjWHSMB" rel="noopener" target="_blank">Discord komunitas</a></p>
+</div>
+</footer>
+<script>
+(function(){
+  function go(e){
+    var el=e.target.closest('[data-scroll]'); if(!el) return;
+    var id=el.getAttribute('data-scroll');
+    var t=document.querySelector('[data-section-id="'+id+'"]')||document.getElementById(el.getAttribute('href').slice(1));
+    if(!t) return;
+    e.preventDefault();
+    t.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.addEventListener('click',go,true);
+})();
+</script>
+</body>
+</html>
