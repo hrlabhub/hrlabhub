@@ -56,6 +56,17 @@
   .cb-more{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;line-height:1.5;color:#E2E8F0}
   .cb-more li{padding:7px 0 7px 22px;position:relative}
   .cb-more li:before{content:"";position:absolute;left:3px;top:14px;width:8px;height:8px;background:#F7C948;transform:rotate(45deg)}
+  #cbBox{scroll-margin-top:12px}
+  .cb-0{margin-top:0}
+  .cb-n{font-size:13px;font-weight:600;color:#CBD5E1;margin-top:14px}
+  .cb-bar{height:6px;margin-top:6px;background:rgba(255,255,255,.16)}
+  .cb-bar i{display:block;height:100%;width:15%;background:#F7C948}
+  .cb-lock{margin:8px 0 0;padding:0;list-style:none}
+  .cb-lock li{position:relative;margin-top:6px;padding:9px 12px 9px 42px;background:rgba(255,255,255,.07);line-height:1.4}
+  .cb-lock li:before{content:"";position:absolute;left:13px;top:50%;width:17px;height:17px;margin-top:-9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F7C948' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 8 0v4'/%3E%3C/svg%3E") center/contain no-repeat}
+  .cb-lock b{display:block;font-size:14.5px;color:#fff}
+  .cb-lock span{font-size:12.5px;color:#CBD5E1}
+  .cb-c{text-align:center;margin-top:10px}
   .cb-again{display:block;margin:12px auto 0;padding:10px;background:none;border:0;color:#CBD5E1;font-size:14px;text-decoration:underline;cursor:pointer}
   .cb-note{font-size:12.5px;line-height:1.55;color:#94A3B8;margin-top:14px}
 </style>
@@ -545,14 +556,14 @@ Semua produk
   function result(){
     ev('CobaSelesai');
     var n={}, top=ans[ans.length-1]; ans.forEach(function(k){ n[k]=(n[k]||0)+1; }); ans.forEach(function(k){ if(n[k]>n[top]) top=k; });
-    var w=D.W[top], h=el('h3','cb-w',w.n), r=el('div','cb-role'), u=el('ul','cb-more'), a=el('a','btn-accent chamfer block w-full px-6 py-4 text-center font-head text-[16px] font-extrabold uppercase tracking-[0.04em]','Buka semua \u00b7 Rp39.000'), g=el('button','cb-again','Ulangi 3 pertanyaan');
+    var w=D.W[top], h=el('h3','cb-w',w.n), m=el('div','cb-bar'), u=el('ul','cb-lock'), a=el('a','btn-accent chamfer block w-full px-4 py-4 text-center font-head text-[16px] font-extrabold uppercase tracking-[0.02em]','Lanjut main \u00b7 Rp39.000'), g=el('button','cb-again','Ulangi 3 pertanyaan');
     box.textContent='';
-    r.appendChild(el('b','',w.r[0])); r.appendChild(document.createTextNode(w.day));
-    ['Tiga dunia teratasmu dari 20 percikan, lengkap dengan persentasenya','Karaktermu: satu dari 20 archetype Nexplorer','Keseharian, skill, dan jalur masuk 54 peran, termasuk '+w.r[1]+' dan '+w.r[2],'Passport dan laporan lengkap ke emailmu'].forEach(function(x){ u.appendChild(el('li','',x)); });
-    a.href='https://lynk.id/hrlabhub/8rmj7mdjl8z0/checkout'; a.setAttribute('data-checkout',''); a.setAttribute('data-posisi','coba'); a.style.marginTop='16px';
+    m.appendChild(el('i')); m.setAttribute('aria-hidden','true');
+    [['Dunia kedua dan ketigamu','Plus persentase keenam dunia'],['Karaktermu','Satu dari 20 archetype Nexplorer'],['Sehari jadi '+w.r[0],'Juga '+w.r[1]+', '+w.r[2]+', dan 51 peran lain'],['Passport dan laporan lengkap','Dikirim ke emailmu']].forEach(function(x){ var l=el('li'); l.appendChild(el('b','',x[0])); l.appendChild(el('span','',x[1])); u.appendChild(l); });
+    a.href='https://lynk.id/hrlabhub/8rmj7mdjl8z0/checkout'; a.setAttribute('data-checkout',''); a.setAttribute('data-posisi','coba'); a.style.marginTop='14px';
     g.type='button'; g.onclick=function(){ ans=[]; ask(); };
-    add(el('p','cb-p','Dunia yang paling menarik buatmu saat ini:'),h,el('p','cb-t',w.t),el('p','cb-p',w.d),el('p','cb-l','Contoh keseharian satu peran'),r,el('p','cb-l','Yang terbuka di versi lengkap'),u,a,el('p','cb-note','Hasil ini baru dari 3 pertanyaan, jadi anggap sebagai petunjuk awal. Nexus adalah game eksplorasi karier dan tidak menggantikan tes psikologi.'),g);
-    focus(h);
+    add(el('p','cb-p cb-0','Petunjuk awal: duniamu condong ke'),h,el('p','cb-t',w.t),el('p','cb-n','Baru 3 dari 20 percikan'),m,el('p','cb-l','Masih terkunci'),u,a,el('p','cb-note cb-c','Sekali bayar. Kode akses masuk ke email, berlaku 90 hari.'),g);
+    focus(h); box.scrollIntoView({behavior:'smooth',block:'start'});
   }
   ask(true);
 })();
