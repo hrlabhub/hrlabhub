@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='%23f7cb5f'/%3E%3Crect x='19' y='4' width='12' height='32' rx='6' transform='rotate(18 25 20)' fill='%23f7cb5f'/%3E%3C/svg%3E">
+<title>Teng-GO: Absensi, Cuti &amp; Lembur | HR Lab Hub</title>
+<meta content="Aplikasi absensi selfie + lokasi, cuti, dan lembur untuk UMKM. Data di Google Sheets milik perusahaan sendiri. Sekali bayar, tanpa biaya per karyawan." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/></noscript>
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.left-1\/2{left:50%}.top-4{top:1rem}.z-50{z-index:50}.z-\[60\]{z-index:60}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.ml-6{margin-left:1.5rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.mt-9{margin-top:2.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.aspect-video{aspect-ratio:16/9}.\!h-10{height:2.5rem!important}.h-1{height:.25rem}.h-1\.5{height:.375rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-\[40px\]{min-height:40px}.\!w-10{width:2.5rem!important}.w-1{width:.25rem}.w-1\.5{width:.375rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.translate-y-full{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-full{--tw-translate-y:100%}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.scroll-mt-20{scroll-margin-top:5rem}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-10{gap:2.5rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-200>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-bl-sm{border-bottom-left-radius:.125rem}.rounded-br-sm{border-bottom-right-radius:.125rem}.border{border-width:1px}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-\[\#0F766E\]{--tw-border-opacity:1;border-color:rgb(15 118 110/var(--tw-border-opacity,1))}.border-\[\#0F766E\]\/20{border-color:rgba(15,118,110,.2)}.border-\[\#F59E0B\]\/30{border-color:rgba(245,158,11,.3)}.border-\[\#F59E0B\]\/40{border-color:rgba(245,158,11,.4)}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-400{--tw-border-opacity:1;border-color:rgb(148 163 184/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/25{border-color:hsla(0,0%,100%,.25)}.bg-\[\#051312\]{--tw-bg-opacity:1;background-color:rgb(5 19 18/var(--tw-bg-opacity,1))}.bg-\[\#051312\]\/95{background-color:rgba(5,19,18,.95)}.bg-\[\#0F172A\]{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-\[\#0F766E\]{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.bg-\[\#0F766E\]\/10{background-color:rgba(15,118,110,.1)}.bg-\[\#0F766E\]\/\[0\.05\]{background-color:rgba(15,118,110,.05)}.bg-\[\#3B1E00\]{--tw-bg-opacity:1;background-color:rgb(59 30 0/var(--tw-bg-opacity,1))}.bg-\[\#92400E\]{--tw-bg-opacity:1;background-color:rgb(146 64 14/var(--tw-bg-opacity,1))}.bg-\[\#F59E0B\]{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-\[\#F59E0B\]\/10{background-color:rgba(245,158,11,.1)}.bg-\[\#F59E0B\]\/15{background-color:rgba(245,158,11,.15)}.bg-\[\#F59E0B\]\/\[0\.06\]{background-color:rgba(245,158,11,.06)}.bg-\[\#F8FAFC\]{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.bg-white\/\[0\.07\]{background-color:hsla(0,0%,100%,.07)}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:.25rem}.pb-16{padding-bottom:4rem}.pt-10{padding-top:2.5rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-\[1\.7rem\]{font-size:1.7rem}.text-\[1\.8rem\]{font-size:1.8rem}.text-\[11\.5px\]{font-size:11.5px}.text-\[11px\]{font-size:11px}.text-\[12\.5px\]{font-size:12.5px}.text-\[12px\]{font-size:12px}.text-\[13\.5px\]{font-size:13.5px}.text-\[13px\]{font-size:13px}.text-\[14\.5px\]{font-size:14.5px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-\[16\.5px\]{font-size:16.5px}.text-\[16px\]{font-size:16px}.text-\[17px\]{font-size:17px}.text-\[19px\]{font-size:19px}.text-\[2\.05rem\]{font-size:2.05rem}.text-\[2\.4rem\]{font-size:2.4rem}.text-\[21px\]{font-size:21px}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-\[1\.08\]{line-height:1.08}.leading-loose{line-height:2}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.12em\]{letter-spacing:.12em}.tracking-\[0\.14em\]{letter-spacing:.14em}.tracking-\[0\.1em\]{letter-spacing:.1em}.tracking-wide{letter-spacing:.025em}.text-\[\#0F172A\]{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-\[\#0F766E\]{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.text-\[\#3B1E00\]{--tw-text-opacity:1;color:rgb(59 30 0/var(--tw-text-opacity,1))}.text-\[\#92400E\]{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-\[\#FCD34D\]{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.shadow-\[0_1px_2px_rgba\(15\2c 23\2c 42\2c \.04\)\]{--tw-shadow:0 1px 2px rgba(15,23,42,.04);--tw-shadow-colored:0 1px 2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_25px_60px_-40px_rgba\(15\2c 118\2c 110\2c \.55\)\]{--tw-shadow:0 25px 60px -40px rgba(15,118,110,.55);--tw-shadow-colored:0 25px 60px -40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_30px_60px_-40px_rgba\(15\2c 23\2c 42\2c \.55\)\]{--tw-shadow:0 30px 60px -40px rgba(15,23,42,.55);--tw-shadow-colored:0 30px 60px -40px var(--tw-shadow-color)}.shadow-\[0_30px_60px_-40px_rgba\(15\2c 23\2c 42\2c \.55\)\],.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.hover\:border-\[\#0F766E\]\/30:hover{border-color:rgba(15,118,110,.3)}.hover\:border-white\/40:hover{border-color:hsla(0,0%,100%,.4)}.hover\:bg-white\/10:hover{background-color:hsla(0,0%,100%,.1)}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:p-10{padding:2.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pb-20{padding-bottom:5rem}.sm\:pt-12{padding-top:3rem}.sm\:pt-6{padding-top:1.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[12px\]{font-size:12px}.sm\:text-\[14\.5px\]{font-size:14.5px}.sm\:text-\[16\.5px\]{font-size:16.5px}.sm\:text-\[16px\]{font-size:16px}.sm\:text-\[17px\]{font-size:17px}.sm\:text-\[2\.8rem\]{font-size:2.8rem}.sm\:text-\[21px\]{font-size:21px}}@media (min-width:768px){.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:p-8{padding:2rem}.md\:px-8{padding-left:2rem;padding-right:2rem}.md\:py-20{padding-top:5rem;padding-bottom:5rem}.md\:py-24{padding-top:6rem}.md\:pb-24,.md\:py-24{padding-bottom:6rem}.md\:pt-14{padding-top:3.5rem}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:gap-14{gap:3.5rem}.lg\:text-\[3\.4rem\]{font-size:3.4rem}}</style>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,.font-head{font-family:'Sora',system-ui,sans-serif;letter-spacing:-0.02em}
+  .hero-bg{
+    background-color:#071B1A;
+    background-image:
+      radial-gradient(880px 520px at 10% -12%, rgba(15,118,110,.90), transparent 62%),
+      radial-gradient(680px 420px at 92% -4%, rgba(245,158,11,.20), transparent 66%),
+      radial-gradient(620px 520px at 72% 112%, rgba(15,118,110,.40), transparent 70%),
+      linear-gradient(180deg,#051312 0%, #07201D 55%, #0A2A27 100%);
+  }
+  .hero-grid{
+    background-image:linear-gradient(to right, rgba(255,255,255,.055) 1px, transparent 1px),
+                     linear-gradient(to bottom, rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+    -webkit-mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+  }
+  .btn-accent{
+    background-image:linear-gradient(135deg,#FCD34D 0%,#F59E0B 52%,#D97706 100%);
+    box-shadow:0 14px 34px -14px rgba(245,158,11,.75);
+    transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+  }
+  .btn-accent:hover{transform:translateY(-1px);filter:brightness(1.04);box-shadow:0 18px 40px -14px rgba(245,158,11,.85)}
+  .btn-accent:active{transform:translateY(0)}
+  .card-hover{transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
+  .card-hover:hover{transform:translateY(-3px);box-shadow:0 22px 45px -28px rgba(15,23,42,.35);border-color:rgba(15,118,110,.35)}
+  .grad-text{background-image:linear-gradient(100deg,#5EEAD4 0%,#FCD34D 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:#0F766E}
+  .ico{display:flex;height:44px;width:44px;align-items:center;justify-content:center;border-radius:.5rem;background:rgba(15,118,110,.1);color:#0F766E}
+  details summary::-webkit-details-marker{display:none}
+  details summary{list-style:none}
+  details summary .chev{transition:transform .2s ease}
+  details[open] summary .chev{transform:rotate(180deg)}
+  details[open] summary{color:#0F766E}
+</style>
+<!-- META PIXEL: HR LAB HUB Web (1855229635670334) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1855229635670334');
+fbq('track', 'PageView');
+var HRLAB_PRODUK = {content_name: 'Teng-GO', content_type: 'product', value: 149000, currency: 'IDR'};
+fbq('track', 'ViewContent', HRLAB_PRODUK);
+
+// Klik tombol ke Lynk.id: kirim InitiateCheckout dulu, lalu pindah halaman setelah ±300 ms
+// supaya event sempat terkirim sebelum browser meninggalkan halaman ini.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="lynk.id"]');
+  if (!a || !window.fbq) return;
+  fbq('track', 'InitiateCheckout', HRLAB_PRODUK);
+  if (a.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+  e.preventDefault();
+  var href = a.href;
+  setTimeout(function () { window.location.href = href; }, 300);
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1855229635670334&ev=PageView&noscript=1"/></noscript>
+<!-- END META PIXEL -->
+<style>
+  .phone-frame{max-width:300px;aspect-ratio:9/16}
+  .bubble-dark{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.07)}
+  .chip{display:inline-flex;align-items:center;gap:.375rem;border-radius:9999px;padding:.25rem .75rem;font-size:12px;font-weight:600}
+</style>
+</head>
+
+<body class="antialiased">
+<!-- HERO -->
+<section class="hero-bg relative overflow-hidden" id="top">
+<div class="hero-grid pointer-events-none absolute inset-0"></div>
+<div class="relative mx-auto max-w-6xl px-5 pt-5 sm:pt-6">
+<nav aria-label="Navigasi" class="flex items-center justify-between gap-4">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../"><svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg><span class="font-head text-[14px] font-bold text-white">HR Lab Hub</span></a>
+<a class="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-4 text-[13px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10" href="../#produk"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24" width="14"><path d="m15 18-6-6 6-6"></path></svg>Semua produk</a>
+</nav>
+</div>
+<div class="relative mx-auto max-w-6xl px-5 pb-16 pt-10 sm:pb-20 sm:pt-12 md:pb-24 md:pt-14">
+<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+<div class="lg:col-span-7">
+<div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-teal-100 sm:text-[12px]"><span class="h-1.5 w-1.5 rounded-full bg-[#F59E0B]"></span>Teng-GO · Absensi, Cuti &amp; Lembur</div>
+<h1 class="font-head text-[2.05rem] font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-[3.4rem]">Jam 17.00 teng, HR-nya juga <span class="grad-text">bisa go pulang.</span></h1>
+<p class="mt-6 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[17px]">Karyawan absen pakai selfie dan lokasi dari HP. Cuti, izin, dan lembur diajukan lewat aplikasi, atasan tinggal approve. Rekap akhir bulan sudah jadi, tersimpan di Google Sheets milik perusahaanmu sendiri.</p>
+<div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+<a class="btn-accent rounded-lg px-7 py-4 text-center text-[16px] font-bold text-[#3B1E00]" href="https://lynk.id/hrlabhub/zgmgx1o7lw94/checkout">Ambil Sekarang · Rp149.000</a>
+<a class="rounded-lg border border-white/25 px-7 py-4 text-center text-[15px] font-semibold text-white hover:bg-white/10" href="#video" data-scroll="video">Lihat preview ↓</a>
+</div>
+<p class="mt-3 text-[13px] text-slate-300"><span class="line-through text-slate-500">Rp299.000</span> · Harga rilis sampai 31 Januari 2027 · Sekali bayar, tanpa biaya per karyawan</p>
+</div>
+<div class="lg:col-span-5">
+<p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-400">Chat yang masuk ke HR setiap hari</p>
+<div class="space-y-3 text-[14.5px] text-slate-100">
+<div class="rounded-lg rounded-bl-sm border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur">“Mbak, tadi pagi saya lupa absen, bisa dikoreksi?”</div>
+<div class="ml-6 rounded-lg rounded-br-sm border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur">“Sisa cuti saya tinggal berapa ya?”</div>
+<div class="rounded-lg rounded-bl-sm border border-white/15 bg-white/[0.07] px-5 py-4 backdrop-blur">“Lembur Sabtu kemarin sudah di-acc belum, Pak?”</div>
+<div class="ml-6 rounded-lg rounded-br-sm border border-[#F59E0B]/40 bg-[#F59E0B]/10 px-5 py-4 backdrop-blur">“Rekap absen bulan ini ditunggu finance sore ini.”</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MASALAH -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" id="masalah">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Masalahnya</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Absensi manual makan waktu HR lebih banyak dari yang terlihat.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]">Fingerprint, kertas, foto di grup WhatsApp, lalu semuanya direkap ulang di Excel. Setiap bulan, HR mengulang pekerjaan yang sama.</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Waktu</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">Rekap akhir bulan bisa seharian</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Data absen dari mesin, kertas, dan chat digabung manual ke Excel. Tenggatnya selalu berbarengan dengan payroll.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Chat tanpa henti</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">HR jadi meja informasi</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Sisa cuti, status lembur, lupa absen. Pertanyaan yang sama datang lewat WhatsApp, satu per satu, setiap hari.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Cuti</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">Saldo cuti dihitung pakai ingatan</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Prorata karyawan baru, sisa tahun lalu, cuti setengah hari. Salah hitung sedikit, karyawan protes.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M12 9v4"></path><path d="M12 17h.01"></path><circle cx="12" cy="12" r="9"></circle></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Titip absen</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">Sulit memastikan siapa hadir di mana</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Tanpa foto dan lokasi, absen bisa dititipkan teman. Karyawan di outlet atau lapangan makin sulit dipantau.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M3 3h18v18H3z"></path><path d="M3 9h18M3 15h18M9 3v18"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Approval</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">Izin tercecer di banyak tempat</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Surat izin, chat, dan email. Atasan sudah setuju atau belum, HR harus tanya ulang.</p>
+</div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04)]">
+<div class="ico mb-4"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="14" rx="2" width="20" x="2" y="5"></rect><path d="M2 10h20"></path><path d="M6 15h4"></path></svg></div>
+<p class="text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#0F766E]">Biaya</p>
+<h3 class="font-head mt-1 text-[16.5px] font-bold text-[#0F172A]">Aplikasi absensi ditagih per karyawan</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Aplikasi berlangganan biasanya dibayar per orang setiap bulan. Makin banyak karyawan, makin besar tagihannya.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SOLUSI -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" id="solusi">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Solusinya</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Satu aplikasi untuk absen, cuti, dan lembur.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]"><span class="font-head font-bold text-[#0F172A]">Teng-GO</span> adalah aplikasi absensi dan self-service karyawan berbasis Google Apps Script. Karyawan memakainya dari HP, HR memantau dari dashboard, dan semua data tersimpan di Google Sheets milikmu.</p>
+</div>
+<div class="mt-10 overflow-hidden rounded-lg border border-slate-200">
+<div class="grid grid-cols-2 bg-[#0F172A] px-5 py-3 text-[12px] font-bold uppercase tracking-[0.12em] sm:px-6"><span class="text-slate-400">Sebelumnya</span><span class="text-[#FCD34D]">Dengan Teng-GO</span></div>
+<div class="divide-y divide-slate-200 text-[14px] leading-relaxed sm:text-[14.5px]">
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Absen di kertas, mesin, atau foto di grup</span><span class="font-semibold text-[#0F172A]">Clock in/out dari HP dengan selfie dan radius lokasi</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Rekap manual dari banyak sumber</span><span class="font-semibold text-[#0F172A]">Rekap per periode cut-off, tinggal export</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Saldo cuti dihitung di Excel</span><span class="font-semibold text-[#0F172A]">Saldo cuti otomatis: prorata, carry-over, setengah hari</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Izin dan lembur lewat chat</span><span class="font-semibold text-[#0F172A]">Pengajuan dan approval berjenjang di aplikasi</span></div>
+<div class="grid grid-cols-2 gap-4 px-5 py-4 sm:px-6"><span class="text-slate-500">Bayar per karyawan setiap bulan</span><span class="font-semibold text-[#0F172A]">Sekali bayar, jalan di akun Google sendiri</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CARA KERJA -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" id="cara-kerja">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Cara kerja</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Pasang sekali, dipakai setiap hari.</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">1</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]">Pasang di akun Google</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Ikuti panduan bergambar 27 halaman. Wizard setup bisa menarik data karyawan dari sheet database HR yang sudah ada.</p>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">2</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]">Bagikan link ke karyawan</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Karyawan membuka aplikasi dari HP dan bisa memasangnya di layar utama seperti aplikasi biasa.</p>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<span class="font-head inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F766E] text-[14px] font-bold text-white">3</span>
+<h3 class="font-head mt-4 text-[16.5px] font-bold text-[#0F172A]">Karyawan absen, HR tinggal pantau</h3>
+<p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Kehadiran hari ini, pengajuan yang menunggu, dan rekap periode tampil di dashboard admin.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" id="video">
+<div class="mx-auto max-w-4xl px-5">
+<div class="text-center">
+<p class="eyebrow">Video preview</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Lihat aplikasinya dulu sebelum membeli.</h2>
+<p class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600 sm:text-[16px]">Tampilan karyawan dan admin, dari absen sampai approval.</p>
+</div>
+<div class="phone-frame mx-auto mt-9 overflow-hidden rounded-lg border border-slate-200 bg-[#0F172A] shadow-[0_30px_60px_-40px_rgba(15,23,42,.55)]">
+<div class="relative h-full w-full">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute inset-0 h-full w-full" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BAVqrPOSVe8?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Preview Teng-GO"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FITUR -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" id="fitur">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Fitur utama</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Yang biasanya dikerjakan manual, sekarang jalan sendiri.</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Absen selfie + lokasi</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Clock in/out dengan kamera langsung dan batas radius lokasi kantor atau outlet yang kamu daftarkan.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Shift &amp; pola kerja</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Jadwal shift mingguan, pola 5 hari kerja atau rotasi, toleransi telat dan pulang awal.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Saldo cuti otomatis</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Kuota tahunan, prorata karyawan baru, carry-over, dan cuti setengah hari dihitung sendiri.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M20 6L9 17l-5-5"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Pengajuan &amp; approval</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Cuti, izin, sakit dengan lampiran, lembur, koreksi absen, dan tukar shift. Approval berjenjang atasan lalu HR.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Dashboard tim</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Siapa hadir, belum absen, cuti, atau libur hari ini. Approve massal untuk pengajuan yang menumpuk.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Rekap siap export</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Rekap per periode cut-off: hadir, telat, cuti, dan lembur per karyawan.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Sinkron dari data HR</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Wizard setup bisa memetakan kolom dari sheet database karyawan yang sudah ada, termasuk atasan dari struktur organisasi.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="M22 6l-10 7L2 6"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Notifikasi email</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Pengajuan baru dan hasil approval dikirim ke email terkait secara otomatis.</p></div>
+<div class="card-hover rounded-lg border border-slate-200 bg-white p-6"><div class="ico mb-4 !h-10 !w-10"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="20"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M12 18h.01"></path></svg></div><h3 class="font-head text-[16px] font-bold text-[#0F172A]">Pasang di HP</h3><p class="mt-2 text-[14.5px] leading-relaxed text-slate-600">Bisa ditambahkan ke layar utama HP, tampilan Indonesia/Inggris, mode terang dan gelap.</p></div>
+</div>
+<p class="mt-6 text-[13.5px] text-slate-500">Empat peran akses: Admin HR, Karyawan, Pengatur shift (supervisor), dan Daily worker (tanpa cuti tahunan dan lembur).</p>
+</div>
+</section>
+
+<!-- COCOK UNTUK -->
+<section class="bg-[#0F766E]/[0.05] py-16 md:py-24">
+<div class="mx-auto max-w-6xl px-5">
+<div class="max-w-2xl">
+<p class="eyebrow">Sebelum membeli</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Cocok untukmu?</h2>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<h3 class="font-head mb-4 font-bold text-[#0F172A]">Cocok jika kamu…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>HR atau pemilik UMKM dengan karyawan di kantor, toko, atau beberapa outlet</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Masih merekap absen, cuti, dan lembur secara manual setiap bulan</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Ingin data kehadiran tetap di akun Google perusahaan sendiri</span></li>
+<li class="flex items-start gap-2.5"><svg class="mt-0.5 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><span>Siap memasang sendiri dengan mengikuti panduan (±1 jam)</span></li>
+</ul>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-6">
+<h3 class="font-head mb-4 font-bold text-[#0F172A]">Kurang cocok jika kamu…</h3>
+<ul class="space-y-3 text-[14.5px] text-slate-600">
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">×</span><span>Butuh HRIS skala besar untuk ratusan karyawan sekaligus</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">×</span><span>Membutuhkan face recognition atau mesin fingerprint</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">×</span><span>Mencari aplikasi yang juga menghitung gaji dan pajak</span></li>
+<li class="flex items-start gap-2.5"><span class="font-bold text-slate-400">×</span><span>Ingin dipasangkan atau dikustomisasi oleh pihak lain</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PENAWARAN -->
+<section class="scroll-mt-20 bg-white py-16 md:py-24" id="penawaran">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow">Penawaran</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Sekali bayar, untuk semua karyawanmu.</h2>
+<p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-[16px]">Tidak ada biaya per karyawan dan tidak ada tagihan bulanan.</p>
+</div>
+<div class="mt-10 rounded-lg border border-[#0F766E]/20 bg-white p-6 shadow-[0_25px_60px_-40px_rgba(15,118,110,.55)] sm:p-10">
+<div class="inline-flex items-center gap-2 rounded-full bg-[#F59E0B]/15 px-3 py-1.5 text-[11.5px] font-bold uppercase tracking-[0.1em] text-[#92400E]"><span class="h-1.5 w-1.5 rounded-full bg-[#F59E0B]"></span>Yang kamu dapatkan</div>
+<h3 class="font-head mt-5 text-[19px] font-bold text-[#0F172A] sm:text-[21px]">Teng-GO: Absensi, Cuti &amp; Lembur</h3>
+<ul class="mt-5 space-y-4 text-[14.5px] leading-relaxed text-slate-700">
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]">File aplikasi (Code.gs &amp; Index.html)</p><p class="text-[13.5px] text-slate-500">Backend dan tampilan lengkap, database Google Sheets dibuat otomatis saat setup.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]">Paket GitHub Pages</p><p class="text-[13.5px] text-slate-500">Versi aplikasi karyawan yang bisa dibuka dari akun Google mana pun dan dipasang di layar HP.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]">Panduan instalasi bergambar (PDF, 27 halaman)</p><p class="text-[13.5px] text-slate-500">Langkah demi langkah, untuk akun Gmail maupun Google Workspace.</p></div></li>
+<li class="flex items-start gap-2.5"><svg class="mt-1 shrink-0" fill="none" height="17" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="17"><path d="M20 6L9 17l-5-5"></path></svg><div><p class="font-semibold text-[#0F172A]">Bantuan lewat Discord HR Lab Hub</p><p class="text-[13.5px] text-slate-500">Tempat bertanya kalau ada langkah instalasi yang membingungkan.</p></div></li>
+</ul>
+<div class="mt-7 border-t border-slate-200 pt-6">
+<div class="flex flex-wrap items-end gap-3">
+<span class="font-head text-[2.4rem] font-extrabold leading-none text-[#0F172A] sm:text-[2.8rem]">Rp149.000</span>
+<span class="pb-1 text-[15px] text-slate-400 line-through">Rp299.000</span>
+<span class="mb-1 rounded bg-[#0F766E]/10 px-2 py-1 text-[11.5px] font-bold text-[#0F766E]">Hemat Rp150.000</span>
+</div>
+<p class="mt-3 text-[13.5px] text-slate-500">Harga rilis sampai 31 Januari 2027. Mulai 1 Februari harga naik menjadi Rp199.000.</p>
+<a class="btn-accent mt-7 block w-full rounded-lg px-6 py-4 text-center text-[16px] font-bold text-[#3B1E00]" href="https://lynk.id/hrlabhub/zgmgx1o7lw94/checkout">Ambil Sekarang</a>
+<p class="mt-3 flex items-center justify-center gap-1.5 text-center text-[12px] text-slate-500"><svg class="shrink-0" fill="none" height="13" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="13"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Pembayaran diproses aman melalui Lynk.id · File dikirim ke email</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="scroll-mt-20 bg-[#F8FAFC] py-16 md:py-24" id="faq">
+<div class="mx-auto max-w-3xl px-5">
+<div class="text-center">
+<p class="eyebrow">FAQ</p>
+<h2 class="font-head mt-3 text-[1.7rem] font-bold leading-tight text-[#0F172A] sm:text-4xl">Pertanyaan yang sering muncul.</h2>
+</div>
+<div class="mt-9 space-y-3">
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30" open>
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Saya tidak bisa coding. Bisa pasang sendiri?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Bisa. Ikuti panduan PDF bergambar, sekitar 1 jam, tanpa menulis kode. Kalau ada langkah yang membingungkan, tanyakan di Discord HR Lab Hub.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Ada biaya bulanan atau per karyawan?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Tidak. Sekali bayar, aplikasi berjalan di akun Google milikmu. Jumlah karyawan tidak menambah biaya.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Apakah data karyawan saya aman?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Data kehadiran, foto selfie, dan lampiran tersimpan di Google Sheets dan Google Drive milikmu sendiri. Kami tidak punya akses ke datamu.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Karyawan harus punya akun Google?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Tidak perlu. Karyawan login dengan email dan PIN. Dengan paket GitHub Pages, aplikasi bisa dibuka dari akun Google mana pun.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Bisa untuk beberapa outlet atau lokasi?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Bisa. Daftarkan beberapa lokasi dengan radius masing-masing, lalu atur lokasi kerja per karyawan.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Apakah sudah termasuk hitung gaji?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Belum. Teng-GO menyiapkan rekap hadir, telat, cuti, dan lembur per periode. Perhitungan gaji dan pajak dilakukan di luar aplikasi.</p>
+</details>
+<details class="group rounded-lg border border-slate-200 bg-white px-5 py-4 transition hover:border-[#0F766E]/30">
+<summary class="font-head flex cursor-pointer items-center justify-between gap-4 text-[15px] font-semibold text-[#0F172A]">Bagaimana produk dikirim?<svg class="chev shrink-0" fill="none" height="18" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="mt-3 text-[14.5px] leading-relaxed text-slate-600">Setelah pembayaran di Lynk.id, link folder berisi file aplikasi, paket GitHub Pages, dan panduan PDF dikirim ke emailmu.</p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="bg-white py-16 md:py-20">
+<div class="mx-auto max-w-3xl px-5">
+<div class="rounded-lg border border-[#F59E0B]/30 bg-[#F59E0B]/[0.06] p-6 md:p-8">
+<h2 class="font-head mb-2 text-[21px] font-bold text-[#0F172A]">⚠️ Wajib dibaca sebelum membeli</h2>
+<p class="mb-6 text-[14px] text-slate-600">Supaya kamu tahu apa yang perlu diantisipasi.</p>
+<ul class="space-y-3 text-[14px] leading-relaxed text-slate-700">
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Google membatasi pemakaian harian. Akun Gmail sekitar 100 email dan 90 menit proses otomatis per hari; Google Workspace lebih longgar. Batas ini ditentukan Google dan bisa berubah.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Akun Google Workspace: admin IT mungkin perlu mengizinkan akses Apps Script. Peringatan "aplikasi belum diverifikasi" saat pertama memasang itu normal.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Aplikasi karyawan versi GitHub Pages bersifat publik (bisa dibuka siapa pun yang punya link), tetapi datanya tetap di Google Sheets milikmu dan butuh login.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Butuh izin kamera dan GPS di HP karyawan. GPS bisa meleset di dalam gedung, jadi atur radius lokasi dengan longgar.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Verifikasi memakai selfie dan lokasi, tanpa face recognition atau fingerprint. Foto selfie memakai kuota Google Drive.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Setiap aksi butuh beberapa detik karena berjalan di Google Apps Script. Dirancang untuk UMKM, bukan HRIS skala besar.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Tidak termasuk perhitungan gaji (payroll) dan pajak.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Instalasi dilakukan sendiri dengan mengikuti panduan. Tidak ada jasa instalasi atau kustomisasi; bantuan lewat Discord.</span></li>
+<li class="flex gap-2.5"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#92400E]"></span><span>Produk digital dikirim lewat email. Tonton video preview dulu supaya yakin sesuai kebutuhan.</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CTA PENUTUP -->
+<section class="hero-bg relative overflow-hidden">
+<div class="hero-grid pointer-events-none absolute inset-0"></div>
+<div class="relative mx-auto max-w-4xl px-5 py-16 text-center md:py-24">
+<h2 class="font-head text-[1.8rem] font-extrabold leading-tight text-white sm:text-4xl">Rekap absen bulan depan, <span class="grad-text">sudah jadi duluan.</span></h2>
+<p class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-[16.5px]">Karyawan absen dan mengajukan cuti sendiri dari HP. Kamu tinggal approve, export, lalu pulang tepat waktu.</p>
+<div class="mt-7 flex items-end justify-center gap-3">
+<span class="pb-1 text-[16px] text-slate-400 line-through">Rp299.000</span>
+<span class="font-head text-[2.4rem] font-extrabold leading-none text-white">Rp149.000</span>
+</div>
+<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+<a class="btn-accent w-full rounded-lg px-7 py-4 text-[15px] font-bold text-[#3B1E00] sm:w-auto" href="https://lynk.id/hrlabhub/zgmgx1o7lw94/checkout">Ambil Teng-GO</a>
+<a class="w-full rounded-lg border border-white/20 bg-white/5 px-6 py-4 text-[15px] font-semibold text-white transition hover:border-white/40 hover:bg-white/10 sm:w-auto" href="#video" data-scroll="video">Tonton preview dulu</a>
+</div>
+<p class="mt-6 text-[12.5px] text-slate-400">Harga rilis sampai 31 Januari 2027 · Sekali bayar · Tanpa coding</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#051312] py-10">
+<div class="mx-auto flex max-w-6xl flex-col gap-5 px-5 sm:flex-row sm:items-center sm:justify-between">
+<a aria-label="HR Lab Hub, kembali ke beranda" class="flex items-center gap-2.5" href="../"><svg aria-hidden="true" class="shrink-0" height="22" viewBox="500 590 920 920" width="22"><circle cx="680" cy="758" fill="#FFDE59" r="153"></circle><line stroke="#FFDE59" stroke-linecap="round" stroke-width="258" x1="1268" x2="978" y1="755" y2="1349"></line></svg><span class="font-head text-[14px] font-bold text-white">HR Lab Hub</span></a>
+<p class="text-[12.5px] leading-relaxed text-slate-500">Aplikasi digital untuk tim HR · @hrlabhub</p>
+</div>
+</footer>
+<script>
+(function(){
+  function go(e){
+    var el=e.target.closest('[data-scroll]'); if(!el) return;
+    var id=el.getAttribute('data-scroll');
+    var t=document.getElementById(id)||document.getElementById(el.getAttribute('href').slice(1));
+    if(!t) return;
+    e.preventDefault();
+    t.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.addEventListener('click',go,true);
+})();
+</script>
+<!-- STICKY CTA (HP) -->
+<div id="stickyCta" class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#051312]/95 px-4 py-3 backdrop-blur transition-transform duration-300 translate-y-full md:hidden">
+<div class="mx-auto flex max-w-6xl items-center justify-between gap-3">
+<div class="leading-tight"><div class="text-[11px] text-slate-400"><span class="line-through">Rp299.000</span></div><div class="text-[17px] font-extrabold text-white"><span>Rp149.000</span> <span class="text-[11px] font-medium text-slate-400">sekali bayar</span></div></div>
+<a class="btn-accent rounded-lg px-5 py-3 text-[15px] font-bold text-[#3B1E00]" href="https://lynk.id/hrlabhub/zgmgx1o7lw94/checkout">Ambil Sekarang</a>
+</div>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('stickyCta'); if(!bar) return;
+  var offer=document.getElementById('penawaran');
+  function upd(){
+    var y=window.scrollY||0;
+    var hide=false;
+    if(offer){var r=offer.getBoundingClientRect(); hide=r.top<window.innerHeight && r.bottom>0;}
+    bar.classList.toggle('translate-y-full', y<500 || hide);
+  }
+  window.addEventListener('scroll',upd,{passive:true}); upd();
+})();
+</script>
+<script>
+/* PELACAKAN: seberapa jauh pengunjung scroll, apakah lihat harga, apakah buka video */
+(function(){
+  if(!window.fbq) return;
+  var sent={};
+  function once(k,fn){ if(sent[k]) return; sent[k]=1; fn(); }
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement, p=(h.scrollTop+window.innerHeight)/h.scrollHeight*100;
+    [25,50,75,100].forEach(function(d){ if(p>=d-2) once('s'+d,function(){ fbq('trackCustom','Scroll',{depth:d}); }); });
+  },{passive:true});
+  if('IntersectionObserver' in window){
+    [['penawaran','LihatHarga'],['video','LihatVideo']].forEach(function(x){
+      var el=document.getElementById(x[0]); if(!el) return;
+      new IntersectionObserver(function(en,ob){ if(en[0].isIntersecting){ once(x[1],function(){ fbq('trackCustom',x[1]); }); ob.disconnect(); } },{threshold:0.4}).observe(el);
+    });
+  }
+  window.addEventListener('blur',function(){
+    setTimeout(function(){ var a=document.activeElement; if(a && a.tagName==='IFRAME') once('play',function(){ fbq('trackCustom','PutarVideo'); }); },0);
+  });
+})();
+</script>
+</body>
+</html>
